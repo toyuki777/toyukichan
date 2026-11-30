@@ -37,7 +37,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: https://toyuki777.github.io/toyukichan/
     steps:
       - name: main を取得
         uses: actions/checkout@v7
@@ -66,6 +66,25 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - name: Pages で公開
-        id: deployment
+      # 登録した直後は、成果物が一覧にまだ出ないことがある（actions/deploy-pages の issue 451。2026年11月から多い）。
+      # 少し待ってから公開し、だめなら間をあけて2回までやり直す。
+      - name: 成果物が一覧に出るのを待つ
+        run: sleep 20
+      - name: Pages で公開（1回目）
+        id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: 2回目の前に待つ
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - name: Pages で公開（2回目）
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: 3回目の前に待つ
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 90
+      - name: Pages で公開（3回目）
+        if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
