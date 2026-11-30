@@ -1,0 +1,71 @@
+name: note の材料とページを更新
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+    - cron: '40 18 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 更新の範囲
+        type: choice
+        required: true
+        default: fetch
+        options:
+          - fetch
+          - fetch-all
+  push:
+    branches: [main]
+    paths:
+      - build.py
+      - '材料/**'
+      - 'site/img/**'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: main を取得
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Python を用意
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 材料を取得してページを生成
+        env:
+          UPDATE_MODE: ${{ (github.event_name == 'schedule' && github.event.schedule == '40 18 * * *' && 'fetch-all') || (github.event_name == 'workflow_dispatch' && inputs.mode) || 'fetch' }}
+        run: python3 build.py "--${UPDATE_MODE}"
+      - name: 変更された材料を保存
+        run: |
+          if ! git diff --quiet -- 材料/material.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- 材料/material.json
+            git commit -m '材料を更新 [skip ci]'
+            git push origin HEAD:main
+          fi
+      - name: Pages を準備
+        uses: actions/configure-pages@v5
+      - name: 生成したページをアップロード
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Pages で公開
+        id: deployment
+        uses: actions/deploy-pages@v4
