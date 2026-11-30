@@ -40,11 +40,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: main を取得
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
       - name: Python を用意
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: 材料を取得してページを生成
@@ -61,11 +61,11 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Pages を準備
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: 生成したページをアップロード
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - name: Pages で公開
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
