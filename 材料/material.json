@@ -1,5 +1,5 @@
 {
-  "取得日時": "2026-12-18T04:44:45+09:00",
+  "取得日時": "2026-12-18T07:26:57+09:00",
   "note": {
     "名前": "とゆきちゃん",
     "url": "https://note.com/toyuki777",
@@ -377,31 +377,36 @@
       "title": "【無料・深掘り｜経営の旅】一人暮らしの利用者が訪問中に吐いたら、汚れた服と布団は誰がどう片づける？――職員が帰る前に片づけの続きを人に渡す",
       "url": "https://note.com/toyuki777/n/n008ffacf0136",
       "date": "Fri, 18 Dec 2026 03:45:22 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/351338242/rectangle_large_type_2_c8b32f2d0833f35dd9b8a9a3a135941c.png?width=800"
+      "image": "https://assets.st-note.com/production/uploads/images/351338242/rectangle_large_type_2_c8b32f2d0833f35dd9b8a9a3a135941c.png?fit=bounds&quality=85&width=1280",
+      "image_local": "img/new_n008ffacf0136.jpg"
     },
     {
       "title": "【無料・深掘り｜第2章 臨床の旅｜子ども】「負けるとひっくり返すから、すごろくはやらせない」――勝ちをゆずる前に止まる工程を一つ見つける",
       "url": "https://note.com/toyuki777/n/nc4f2cbc6d895",
       "date": "Fri, 18 Dec 2026 03:43:59 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/351338144/rectangle_large_type_2_6fb951c9ca89bd5aa6b5f5ca2e5d463b.png?width=800"
+      "image": "https://assets.st-note.com/production/uploads/images/351338144/rectangle_large_type_2_6fb951c9ca89bd5aa6b5f5ca2e5d463b.png?fit=bounds&quality=85&width=1280",
+      "image_local": "img/new_nc4f2cbc6d895.jpg"
     },
     {
       "title": "【無料・深掘り｜経営の旅】「大掃除って、休みの日にやるんですか」と職員に聞かれたとき――事務所の掃除は管理者が日と範囲を決める仕事",
       "url": "https://note.com/toyuki777/n/nb7ace0b5c632",
       "date": "Fri, 18 Dec 2026 03:42:15 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/351337986/rectangle_large_type_2_cd44d0f81cff02799dd4d9453bf4f330.png?width=800"
+      "image": "https://assets.st-note.com/production/uploads/images/351337986/rectangle_large_type_2_cd44d0f81cff02799dd4d9453bf4f330.png?fit=bounds&quality=85&width=1280",
+      "image_local": "img/new_nb7ace0b5c632.jpg"
     },
     {
       "title": "【無料・深掘り｜第2章 臨床の旅｜脳卒中後の片麻痺】「片手で包丁は危ないって、娘が言うの」――片麻痺で野菜を刻むときは固定を先に決める",
       "url": "https://note.com/toyuki777/n/nc9092e3136d4",
       "date": "Fri, 18 Dec 2026 02:44:25 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/351332506/rectangle_large_type_2_83f5377f5ffb627f20ab2ed18761c22c.png?width=800"
+      "image": "https://assets.st-note.com/production/uploads/images/351332506/rectangle_large_type_2_83f5377f5ffb627f20ab2ed18761c22c.png?fit=bounds&quality=85&width=1280",
+      "image_local": "img/new_nc9092e3136d4.jpg"
     },
     {
       "title": "【無料・深掘り｜第1章 国試の旅｜解剖・生理・評価】こむら返り（有痛性筋けいれん）は「水分不足」だけ？――縮めと緩めの知らせのつり合いから筋のけいれんを読む",
       "url": "https://note.com/toyuki777/n/n65fc6ef26b22",
       "date": "Fri, 18 Dec 2026 02:42:54 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/351332291/rectangle_large_type_2_2eb27bcecb69e567b2dd3df20f8fc8ef.png?width=800"
+      "image": "https://assets.st-note.com/production/uploads/images/351332291/rectangle_large_type_2_2eb27bcecb69e567b2dd3df20f8fc8ef.png?fit=bounds&quality=85&width=1280",
+      "image_local": "img/new_n65fc6ef26b22.jpg"
     },
     {
       "title": "【無料・深掘り｜第2章 臨床の旅｜運動器・難病】「車いすだから振袖は無理だよね」――成人式の一日を工程に分けて止まる所を探す",
@@ -1167,10 +1172,10 @@
     ]
   },
   "章ごとの記事数": {
-    "国試": 80,
-    "臨床": 28,
-    "経営": 399,
-    "その他": 93
+    "国試": 81,
+    "臨床": 30,
+    "経営": 400,
+    "その他": 89
   },
   "章ごとのスキの多い記事": {
     "国試": [
@@ -1276,6 +1281,15 @@
         "章": "臨床"
       },
       {
+        "キー": "n3fa35ee9b800",
+        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜がんの放射線治療と通院】「毎日通うって、思っていたより大変で」――平日毎日の通院を数週間続ける人の暮らしを、疲れと時間、家事、仕事、移動から整える",
+        "URL": "https://note.com/toyuki777/n/n3fa35ee9b800",
+        "日付": "2026-12-17T03:42:25+09:00",
+        "画像": "https://assets.st-note.com/production/uploads/images/350842455/rectangle_large_type_2_6cd0c251fffb1fcd978c12a7e8ebba19.png?fit=bounds&quality=85&width=1280",
+        "スキ": 2,
+        "章": "臨床"
+      },
+      {
         "キー": "n958247fb4f60",
         "タイトル": "【無料・深掘り｜第2章 臨床の旅｜脳血管障害・家の風呂】「デイの風呂じゃなくて、家の湯船に肩までつかりたいんだ」――片麻痺のある人の浴槽の出入りと見守り",
         "URL": "https://note.com/toyuki777/n/n958247fb4f60",
@@ -1308,15 +1322,6 @@
         "URL": "https://note.com/toyuki777/n/n3d6d071c1638",
         "日付": "2026-11-16T00:07:01+09:00",
         "画像": "https://assets.st-note.com/img/1794672472-nUvKIu9X8PxbE6pzfqocityV.png",
-        "スキ": 2,
-        "章": "臨床"
-      },
-      {
-        "キー": "n05f36033f53e",
-        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜脊髄損傷・家での食事】「みんなを待たせるのが悪くて、半分で『もういい』と言ってしまうんです」――頸髄損傷のある人が家族と夕食を囲むために、手と腕の力、体調、道具と食卓、介助の頼み方を確かめる",
-        "URL": "https://note.com/toyuki777/n/n05f36033f53e",
-        "日付": "2026-11-15T00:58:03+09:00",
-        "画像": "https://assets.st-note.com/img/1794671825-AVwmuIaCRyp1LYqPQe05t3No.png",
         "スキ": 2,
         "章": "臨床"
       }
@@ -1562,5 +1567,5 @@
       "章": "経営"
     }
   ],
-  "全記事取得日時": "2026-12-17T09:35:38+09:00"
+  "全記事取得日時": "2026-12-18T07:26:56+09:00"
 }
