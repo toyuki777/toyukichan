@@ -1,5 +1,5 @@
 {
-  "取得日時": "2026-12-20T02:39:09+09:00",
+  "取得日時": "2026-12-20T06:15:45+09:00",
   "note": {
     "名前": "とゆきちゃん",
     "url": "https://note.com/toyuki777",
@@ -374,6 +374,18 @@
   ],
   "新着": [
     {
+      "title": "【無料・深掘り｜経営の旅】請求を外注すれば、月初の新規相談を受けられるか――管理者の空く時間から委託を決める",
+      "url": "https://note.com/toyuki777/n/n1d8accd757a6",
+      "date": "Sun, 20 Dec 2026 06:08:10 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】「担当の方の香りが気になって」と言われたら、どう伝えるか――においへの配慮を仕事の決まりにする",
+      "url": "https://note.com/toyuki777/n/n68b05e9779c9",
+      "date": "Sun, 20 Dec 2026 06:04:04 +0900",
+      "image": ""
+    },
+    {
       "title": "【無料・深掘り｜経営の旅】職員のうわさ話に、管理者はどこまで口を出すか――仕事への影響を基準に動く",
       "url": "https://note.com/toyuki777/n/n1b928cbfe0b8",
       "date": "Sat, 19 Dec 2026 19:29:53 +0900",
@@ -528,20 +540,6 @@
       "date": "Thu, 17 Dec 2026 05:42:36 +0900",
       "image": "https://assets.st-note.com/production/uploads/images/350854838/rectangle_large_type_2_1958daffa384dc16ccd3c8c7ea8a318e.png?fit=bounds&quality=85&width=1280",
       "image_local": "img/new_n686e07228b2b.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】事務職に「今月の電気代、こんなに？」と言われたら、誰が請求書を読む？――冬の光熱費を三つの数字に直して決める",
-      "url": "https://note.com/toyuki777/n/n4d95311fbc37",
-      "date": "Thu, 17 Dec 2026 04:45:07 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/350847850/rectangle_large_type_2_c4cdb3d1dd6b4ee78868c816c1546c2a.png?fit=bounds&quality=85&width=1280",
-      "image_local": "img/new_n4d95311fbc37.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜第2章 臨床の旅｜高齢・認知症】「年越しそばは、もういいよ」――ゆでて食べる工程のどこで止まるかを見る",
-      "url": "https://note.com/toyuki777/n/n88c702b3af5f",
-      "date": "Thu, 17 Dec 2026 04:43:54 +0900",
-      "image": "https://assets.st-note.com/production/uploads/images/350847741/rectangle_large_type_2_334c7a1b8bf6fa7db92cb170f729190f.png?fit=bounds&quality=85&width=1280",
-      "image_local": "img/new_n88c702b3af5f.jpg"
     }
   ],
   "本": [
@@ -572,9 +570,29 @@
     "icon": "img/icon.jpg",
     "hero_alt": "「OT国試から、臨床へ。解剖・生理・運動学 × 症例の読み方」と書かれた、とゆきちゃんが机で学ぶイラスト"
   },
-  "公開記事数": 1401,
+  "公開記事数": 1402,
   "フォロワー数": 32,
   "新着30件": [
+    {
+      "キー": "n1d8accd757a6",
+      "タイトル": "【無料・深掘り｜経営の旅】請求を外注すれば、月初の新規相談を受けられるか――管理者の空く時間から委託を決める",
+      "URL": "https://note.com/toyuki777/n/n1d8accd757a6",
+      "日付": "2026-12-20T06:08:10+09:00",
+      "画像": "https://assets.st-note.com/img/1797714401-3BxTbQg5r6m1eaoElHhXDf2u.png",
+      "スキ": 1,
+      "章": "経営",
+      "画像ローカル": "img/new_n1d8accd757a6.jpg"
+    },
+    {
+      "キー": "n68b05e9779c9",
+      "タイトル": "【無料・深掘り｜経営の旅】「担当の方の香りが気になって」と言われたら、どう伝えるか――においへの配慮を仕事の決まりにする",
+      "URL": "https://note.com/toyuki777/n/n68b05e9779c9",
+      "日付": "2026-12-20T06:04:04+09:00",
+      "画像": "https://assets.st-note.com/img/1797676565-mO8t0fKNCaGpo7STcRlsbu1D.png",
+      "スキ": 2,
+      "章": "経営",
+      "画像ローカル": "img/new_n68b05e9779c9.jpg"
+    },
     {
       "キー": "n1b928cbfe0b8",
       "タイトル": "【無料・深掘り｜経営の旅】職員のうわさ話に、管理者はどこまで口を出すか――仕事への影響を基準に動く",
@@ -849,26 +867,6 @@
       "スキ": 1,
       "章": "経営",
       "画像ローカル": "img/new_n84f1e682bd40.jpg"
-    },
-    {
-      "キー": "n3fa35ee9b800",
-      "タイトル": "【無料・深掘り｜第2章 臨床の旅｜がんの放射線治療と通院】「毎日通うって、思っていたより大変で」――平日毎日の通院を数週間続ける人の暮らしを、疲れと時間、家事、仕事、移動から整える",
-      "URL": "https://note.com/toyuki777/n/n3fa35ee9b800",
-      "日付": "2026-12-17T03:42:25+09:00",
-      "画像": "https://assets.st-note.com/production/uploads/images/350842455/rectangle_large_type_2_6cd0c251fffb1fcd978c12a7e8ebba19.png?fit=bounds&quality=85&width=1280",
-      "スキ": 2,
-      "章": "臨床",
-      "画像ローカル": "img/new_n3fa35ee9b800.jpg"
-    },
-    {
-      "キー": "n95ac026cbf1d",
-      "タイトル": "【無料・深掘り｜経営の旅】訪問リハビリの「卒業」を、いつ、どう切り出すか――始めの目標、見直しの時期、切り出し方、家族の不安、次の居場所まで",
-      "URL": "https://note.com/toyuki777/n/n95ac026cbf1d",
-      "日付": "2026-12-17T02:44:23+09:00",
-      "画像": "https://assets.st-note.com/production/uploads/images/350837405/rectangle_large_type_2_1792d4419856b909ab43c6c32c4d37fc.png?fit=bounds&quality=85&width=1280",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n95ac026cbf1d.jpg"
     }
   ],
   "章ごとの新着": {
@@ -1022,6 +1020,24 @@
     ],
     "経営": [
       {
+        "キー": "n1d8accd757a6",
+        "タイトル": "【無料・深掘り｜経営の旅】請求を外注すれば、月初の新規相談を受けられるか――管理者の空く時間から委託を決める",
+        "URL": "https://note.com/toyuki777/n/n1d8accd757a6",
+        "日付": "2026-12-20T06:08:10+09:00",
+        "画像": "https://assets.st-note.com/img/1797714401-3BxTbQg5r6m1eaoElHhXDf2u.png",
+        "スキ": 1,
+        "章": "経営"
+      },
+      {
+        "キー": "n68b05e9779c9",
+        "タイトル": "【無料・深掘り｜経営の旅】「担当の方の香りが気になって」と言われたら、どう伝えるか――においへの配慮を仕事の決まりにする",
+        "URL": "https://note.com/toyuki777/n/n68b05e9779c9",
+        "日付": "2026-12-20T06:04:04+09:00",
+        "画像": "https://assets.st-note.com/img/1797676565-mO8t0fKNCaGpo7STcRlsbu1D.png",
+        "スキ": 2,
+        "章": "経営"
+      },
+      {
         "キー": "n1b928cbfe0b8",
         "タイトル": "【無料・深掘り｜経営の旅】職員のうわさ話に、管理者はどこまで口を出すか――仕事への影響を基準に動く",
         "URL": "https://note.com/toyuki777/n/n1b928cbfe0b8",
@@ -1072,24 +1088,6 @@
         "URL": "https://note.com/toyuki777/n/neff1db6bf086",
         "日付": "2026-12-19T18:47:12+09:00",
         "画像": "https://assets.st-note.com/img/1797673593-mYNL5FCVj94wb6Q2ocx1uTJH.png",
-        "スキ": 1,
-        "章": "経営"
-      },
-      {
-        "キー": "nbcc26fe73dcc",
-        "タイトル": "【無料・深掘り｜経営の旅】自転車で回る訪問は、車より安全で安いのか――使う範囲とやめる条件を先に決める",
-        "URL": "https://note.com/toyuki777/n/nbcc26fe73dcc",
-        "日付": "2026-12-19T18:36:12+09:00",
-        "画像": "https://assets.st-note.com/img/1797672942-LYGbaxzOSJkCTByiN2KZrMXV.png",
-        "スキ": 1,
-        "章": "経営"
-      },
-      {
-        "キー": "n226db14290ac",
-        "タイトル": "【無料・深掘り｜経営の旅】管理者の給与は、何を基準に決めればよいか――管理の時間を守れる手当にする",
-        "URL": "https://note.com/toyuki777/n/n226db14290ac",
-        "日付": "2026-12-19T18:27:55+09:00",
-        "画像": "https://assets.st-note.com/img/1797672442-YGeTqvDQ5KSCkaHBJzl6ZVyr.png",
         "スキ": 1,
         "章": "経営"
       }
