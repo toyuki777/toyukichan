@@ -139,6 +139,7 @@ summary{min-height:44px;font-weight:700;cursor:pointer;padding:8px 0}
 .text details li{padding-left:0;margin:0 0 1.1em}.text details li::before{content:none!important}
 .text details li a{display:block;word-break:break-all;text-underline-offset:3px}
 .text details small{display:block;font-size:14px;color:var(--soft)}
+.text .rights{margin:2.4em 0 0;font-size:14px;line-height:1.75;color:var(--soft)}
 .near{border-top:2px solid var(--edge);max-width:1120px;margin:auto;padding:30px 16px 110px}
 .near h2{font-size:22px}
 .near h2:not(:first-child){margin-top:34px}
@@ -201,7 +202,7 @@ function home(){
  const isle=l=>{const L=ALL.filter(a=>land(a)===l);return `<section class="isle ${l}"><header><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[l]}</svg><div><h2>${LANDS[l].n}</h2><p>${LANDS[l].w} <b>${L.length}本</b></p></div></header>${MAP[l].map(([h,ids])=>`<h3>${h}</h3><ul class="spots">${ids.split(' ').map(id=>[id,L.filter(a=>inPlace(a,id)).length]).filter(x=>x[1]).map(([id,n])=>`<li><a href="#${l}-${id}" style="--d:${Math.min(22,Math.round(6+Math.sqrt(n)*1.5))}px"><i></i>${place(id)}<small>${n}</small></a></li>`).join('')}</ul>`).join('')}</section>`};
  const pick=['k','r','m'].map((l,x)=>{const L=ALL.filter(a=>land(a)===l&&!a.p);return L[(today*97+x*31)%L.length]}).filter(Boolean),pub=!!ALL[0]?.d;
  show(`<section class="sea"><svg class="waves" aria-hidden="true"><defs><pattern id="w" width="190" height="120" patternUnits="userSpaceOnUse"><path d="M14 30q11-12 22 0t22 0M112 88q11-12 22 0t22 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg><div><div class="intro"><div class="mark"><img src="img/pin.jpg" alt="とゆきちゃん"></div><div><h1><span>ケアの国を</span><span>旅する</span></h1><p>とゆきちゃんの記事${ALL.length.toLocaleString()}本を、${ALL.some(a=>a.l==='c')?'4つ':'3つ'}の島から探せます。</p></div></div><div class="isles">${SEAS.filter(l=>ALL.some(a=>land(a)===l)).map(isle).join('')}</div></div></section>
- <div class="wrap">${last&&BY[last]?`<section><h2>つづきから読む</h2><ul class="list">${row(BY[last])}</ul></section>`:''}${pub?`<section><h2>あたらしい記事</h2><ul class="list">${[...ALL].sort(newer).slice(0,6).map(row).join('')}</ul></section>`:''}<section><h2>きょうの行き先</h2><ul class="list">${pick.map(row).join('')}</ul></section>${pub?`<p class="about">noteで公開している無料記事を、読みやすく並べ直したページです。<a href="https://note.com/toyuki777" target="_blank" rel="noopener">noteのとゆきちゃんを開く</a></p>`:''}</div>`);
+ <div class="wrap">${last&&BY[last]?`<section><h2>つづきから読む</h2><ul class="list">${row(BY[last])}</ul></section>`:''}${pub?`<section><h2>あたらしい記事</h2><ul class="list">${[...ALL].sort(newer).slice(0,6).map(row).join('')}</ul></section>`:''}<section><h2>きょうの行き先</h2><ul class="list">${pick.map(row).join('')}</ul></section>${pub?`<p class="about">noteで公開している無料記事を、読みやすく並べ直したページです。<a href="https://note.com/toyuki777" target="_blank" rel="noopener">noteのとゆきちゃんを開く</a>。無断転載はご遠慮ください。</p>`:''}</div>`);
 }
 
 function list(l,id){
@@ -261,7 +262,7 @@ async function article(id){
  if(location.hash!==h0)return;
  last=id;store.set('last',id);
  const S=d.s, near=a.n.map(i=>BY[i]).filter(Boolean),same=near.filter(x=>land(x)===l),oth=near.filter(x=>land(x)!==l);
- $('.art').innerHTML=`<aside aria-label="目次">${trail(S)}</aside><div class="text"><div>${d.l.map(block).join('')}</div>${a.p?`<p><b>この先は有料です。</b>${a.u?'つづきは、noteで読めます。':''}見出しだけを、目次に載せています。</p>`:S.map((s,k)=>{const[x,y]=cutHead(s[0]);return`<section><h2 data-k="${k}" tabindex="-1">${esc(x)}${y?`<span>${esc(y)}</span>`:''}</h2>${s[1].map(block).join('')}</section>`}).join('')}${d.f.length||d.e.length?`<details><summary>参考資料と、確かめた範囲（${d.f.length}件）</summary><ul>${d.f.map(r=>`<li>${tx(r[0])}${r[1].map(u=>link(esc(u),esc(u))).join('')}${r[2]?`<small>${tx(r[2])}</small>`:''}</li>`).join('')}</ul>${d.e.map(x=>`<p><small>${tx(x)}</small></p>`).join('')}</details>`:''}</div>`;
+ $('.art').innerHTML=`<aside aria-label="目次">${trail(S)}</aside><div class="text"><div>${d.l.map(block).join('')}</div>${a.p?`<p><b>この先は有料です。</b>${a.u?'つづきは、noteで読めます。':''}見出しだけを、目次に載せています。</p>`:S.map((s,k)=>{const[x,y]=cutHead(s[0]);return`<section><h2 data-k="${k}" tabindex="-1">${esc(x)}${y?`<span>${esc(y)}</span>`:''}</h2>${s[1].map(block).join('')}</section>`}).join('')}${d.f.length||d.e.length?`<details><summary>参考資料と、確かめた範囲（${d.f.length}件）</summary><ul>${d.f.map(r=>`<li>${tx(r[0])}${r[1].map(u=>link(esc(u),esc(u))).join('')}${r[2]?`<small>${tx(r[2])}</small>`:''}</li>`).join('')}</ul>${d.e.map(x=>`<p><small>${tx(x)}</small></p>`).join('')}</details>`:''}<p class="rights">無断転載はご遠慮ください。引用や紹介をするときは、出典として「とゆきちゃん」の名前と${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">noteの記事のURL</a>`:'記事の題名'}を書いてください。</p></div>`;
  $('.art').insertAdjacentHTML('afterend',`<nav class="near" aria-label="つぎに読む記事">${same.length?`<h2>近くの記事</h2><ul class="list">${same.map(row).join('')}</ul>`:''}${oth.length?`<h2>ほかの島の、つながる記事</h2><ul class="list">${oth.map(row).join('')}</ul>`:''}</nav>`);
  document.body.insertAdjacentHTML('beforeend',`<div class="foot ${l}"><div class="road"><img class="walk" src="img/pin.jpg" alt=""></div><button data-act="toc">目次</button><button data-act="mark"></button><button data-act="size">文字</button></div>`);paintMark(id);
  if(!a.p)watch(id,S);
@@ -287,6 +288,11 @@ document.addEventListener('click',e=>{
  if(b.dataset.act==='size'){sz=(sz+1)%SZ.length;store.set('size',sz);setSize()}
  if(b.dataset.act==='toc'){const d=document.createElement('dialog');d.className=b.closest('.foot').className.replace('foot','').trim();d.setAttribute('aria-label','目次');d.innerHTML=`<div class="dh"><h2>この記事の道のり</h2><button class="x">とじる</button></div>`+$('aside').innerHTML;document.body.append(d);d.onclose=()=>d.remove();d.onclick=x=>{if(x.target===d||x.target.closest('.x'))d.close()};d.showModal();const n=d.querySelector('.now')||d.querySelector('li');if(n){d.querySelector('.walk').style.transform=`translateY(${n.offsetTop+5}px)`;n.scrollIntoView({block:'center'})}}
 });
+// 記事の文章をコピーすると、終わりに出典を付ける。言葉を調べるための短いコピー（20字未満）には付けない
+document.addEventListener('copy',e=>{
+ const a=BY[location.hash.slice(3)],s=getSelection(),x=s.toString().trim(),n=s.rangeCount&&s.getRangeAt(0),art=$('.art .text');
+ if(!a||!n||!art||!n.intersectsNode(art)||x.length<20||e.target.closest?.('input'))return;
+ e.clipboardData.setData('text/plain',`${x}\n\n出典：とゆきちゃん「${a.s.replace(/「/g,'『').replace(/」/g,'』')}」${a.u?'\n'+a.u:''}`);e.preventDefault()});
 function route(){
  if(now)scrolls[now]={y:scrollY,n:document.querySelectorAll('.narrow .list li').length};
  const h=location.hash.slice(1),m=h.match(/^([akrmct])-([a-z0-9]+)$/);now=h||'top';$('dialog')?.close();
