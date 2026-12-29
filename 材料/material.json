@@ -1,5 +1,5 @@
 {
-  "取得日時": "2026-12-30T02:58:52+09:00",
+  "取得日時": "2026-12-30T08:35:23+09:00",
   "note": {
     "名前": "とゆきちゃん",
     "url": "https://note.com/toyuki777",
@@ -374,6 +374,102 @@
   ],
   "新着": [
     {
+      "title": "【無料・深掘り｜第2章 臨床の旅｜内部障害と生活管理】分かっているのに、朝の注射が抜ける――血糖測定・インスリン・足の観察・低血糖への備えを、生活の工程から分解する",
+      "url": "https://note.com/toyuki777/n/n04dc7e20ef41",
+      "date": "Wed, 30 Dec 2026 08:24:38 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第2章 臨床の旅｜神経難病とコミュニケーション】「まだ話せるから、今はいいです」――ALSの意思伝達支援を、話せるうちから段階的に準備する理由",
+      "url": "https://note.com/toyuki777/n/nf3072d788918",
+      "date": "Wed, 30 Dec 2026 08:24:14 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第2章 臨床の旅｜骨折と生活再建】「靴下を履くのが一番こわい」――人工骨頭置換術後の脱臼肢位を生活動作に置き換え、恐れて動かなくなることも防ぐ",
+      "url": "https://note.com/toyuki777/n/nde5568c09ed2",
+      "date": "Wed, 30 Dec 2026 08:23:21 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第1章 国試の旅｜地域作業療法学】手すりを付けたのに、なぜ使われないのか――介護保険の住宅改修と福祉用具の区別から、改修前の動作評価、寸法の考え方、使われない改修の失敗例までを読む",
+      "url": "https://note.com/toyuki777/n/nf721576635bd",
+      "date": "Wed, 30 Dec 2026 08:23:06 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第1章 国試の旅｜中枢神経の障害と臨床医学】「話せない」と「わからない」は、同じ失語なのか――流暢さ・聴理解・復唱・呼称の四つの軸で失語の型を読み、病巣、構音障害との違い、質問の形と文字・絵の使い分けまでをつなぐ",
+      "url": "https://note.com/toyuki777/n/nc44ca2d27126",
+      "date": "Wed, 30 Dec 2026 08:22:45 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第1章 国試の旅｜解剖学】腕を上げるのは、肩だけではない――四つの関節、肩甲上腕リズム、回旋筋腱板の作用と支配神経から、挙上の痛みと更衣・洗髪の困りごとまでを読む",
+      "url": "https://note.com/toyuki777/n/n6f08ecbf993c",
+      "date": "Wed, 30 Dec 2026 08:22:31 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第1章 国試の旅｜精神障害と臨床医学】「元気を出して」は、なぜ届かないのか――うつ病と双極性障害の違いから、休養の保障、負荷の段階づけ、生活リズム、自殺リスクへの配慮、急がない復職までを読む",
+      "url": "https://note.com/toyuki777/n/n725a67537ddb",
+      "date": "Wed, 30 Dec 2026 08:21:51 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜第1章 国試の旅｜作業療法治療学】作業分析と段階づけは「難しさを調整する技術」だけなのか――工程・心身機能・環境・意味への分解から、段階づけと適応の違い、目的に合わせた選び方までを仕組みで読む",
+      "url": "https://note.com/toyuki777/n/nef59c476d0c6",
+      "date": "Wed, 30 Dec 2026 08:21:38 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】管理者が「新年の集まりに顔を出しませんか」と誘われたら誰と行く？――会った相手との次の連携につなげる",
+      "url": "https://note.com/toyuki777/n/na5fa0fe546d6",
+      "date": "Wed, 30 Dec 2026 08:21:09 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】「いつもストーブの前で干している」と言われたら、職員はどう動く？――洗濯物の火災リスクをその場で伝える",
+      "url": "https://note.com/toyuki777/n/nb60e0830ab92",
+      "date": "Wed, 30 Dec 2026 08:20:37 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】家族に「インフルエンザでした」と言われたら訪問は誰が決める？――電話のあとも必要なケアをつなぐ",
+      "url": "https://note.com/toyuki777/n/n2accc9cac7d9",
+      "date": "Wed, 30 Dec 2026 08:20:24 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】取引先に「来月から値上げします」と言われたら誰が比べる？――年間の増額を返答と予算に使う",
+      "url": "https://note.com/toyuki777/n/n8c01c672cde5",
+      "date": "Wed, 30 Dec 2026 08:20:10 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】「私ばかり年末年始に出ている」と言われたら何を返す？――勤務の記録から手当と休みを決める",
+      "url": "https://note.com/toyuki777/n/n3aa77663d6fa",
+      "date": "Wed, 30 Dec 2026 08:19:55 +0900",
+      "image": ""
+    },
+    {
+      "title": "【有料・深掘り｜経営の旅】「看護師が採れない」と言う前に、管理者は職員と何を確かめる？――求人倍率と応募記録で採用条件を見直す",
+      "url": "https://note.com/toyuki777/n/n1c2829b5af33",
+      "date": "Wed, 30 Dec 2026 08:17:34 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】職員が「いつものタイヤで大丈夫」と言ったら、誰が装備を確かめる？――雪道で使う車の備えを決まりにする",
+      "url": "https://note.com/toyuki777/n/n99ce5924f342",
+      "date": "Wed, 30 Dec 2026 08:12:09 +0900",
+      "image": ""
+    },
+    {
+      "title": "【無料・深掘り｜経営の旅】看取りが近い利用者がいる休み前、管理者は当番にどこまで任せる？――相談する場面を先にそろえる",
+      "url": "https://note.com/toyuki777/n/ne7a69b20b125",
+      "date": "Wed, 30 Dec 2026 08:08:59 +0900",
+      "image": ""
+    },
+    {
       "title": "【無料・深掘り｜経営の旅】職員に「源泉徴収票の年収が少ない」と言われたら、誰が説明する？――疑問のある欄から給与の一年を確かめる",
       "url": "https://note.com/toyuki777/n/nc76f07a7215c",
       "date": "Mon, 28 Dec 2026 07:38:31 +0900",
@@ -433,116 +529,6 @@
       "url": "https://note.com/toyuki777/n/n5e4d59040992",
       "date": "Mon, 28 Dec 2026 06:21:57 +0900",
       "image": "https://assets.st-note.com/img/1798406476-SpnxbvKkE5mDWYoNc4zZGgtT.png"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】職員に「冬タイヤはいつ替えますか」と聞かれたら、誰が決める？――交換の予約と費用を先に決める",
-      "url": "https://note.com/toyuki777/n/nf7fc9a82b3a4",
-      "date": "Mon, 28 Dec 2026 06:10:25 +0900",
-      "image": "https://assets.st-note.com/img/1798405781-6bsv0NoHUCmhXaIyuMTBe5iW.png"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】仕事納めの日、休みのあいだの判断を誰に預けるか――「丸投げ」と「預ける」の違いは、渡すものにある",
-      "url": "https://note.com/toyuki777/n/nd0ead8c37ff4",
-      "date": "Mon, 28 Dec 2026 00:26:26 +0900",
-      "image": "https://assets.st-note.com/img/1798385161-BopLD3ZsPGqHTtMQ9Kh25Y0F.png",
-      "image_local": "img/new_nd0ead8c37ff4.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事業所にかけた家族は、留守番電話で次の連絡先が分かるか？――録音を聞いて折り返す役を決める",
-      "url": "https://note.com/toyuki777/n/n9be95d56f8b7",
-      "date": "Mon, 28 Dec 2026 00:25:05 +0900",
-      "image": "https://assets.st-note.com/img/1798385079-79cBgubvKUndZHxEiRlXp6Dj.png",
-      "image_local": "img/new_n9be95d56f8b7.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】道が凍結した朝、職員を訪問に出すか誰が決める？――管理者が不在でも判断を引き継げるようにする",
-      "url": "https://note.com/toyuki777/n/nf1980333d0e9",
-      "date": "Mon, 28 Dec 2026 00:23:40 +0900",
-      "image": "https://assets.st-note.com/img/1798384978-jyDtMehZ3Am0IxLdQkFKia4r.png",
-      "image_local": "img/new_nf1980333d0e9.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】「体温計を置いてきた」と職員に言われたら、誰が連絡する？――連絡から回収までの担当を決める",
-      "url": "https://note.com/toyuki777/n/n04845f8abf27",
-      "date": "Mon, 28 Dec 2026 00:22:13 +0900",
-      "image": "https://assets.st-note.com/img/1798384897-X8P2zgnQl9Haq7UpOBh3D5ux.png",
-      "image_local": "img/new_n04845f8abf27.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの忘年会は、当番の職員もねぎらえているか？――職員の希望を聞く役から決める",
-      "url": "https://note.com/toyuki777/n/n5788247e4efd",
-      "date": "Mon, 28 Dec 2026 00:19:39 +0900",
-      "image": "https://assets.st-note.com/img/1798384723-wvl4fPpZUIz1ku2AWO7be3Bg.png",
-      "image_local": "img/new_n5788247e4efd.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】訪問中に自転車がパンクした職員を誰が助ける？――次の訪問と代わりの足は事業所で引き受ける",
-      "url": "https://note.com/toyuki777/n/n99c1238fd876",
-      "date": "Mon, 28 Dec 2026 00:13:10 +0900",
-      "image": "https://assets.st-note.com/img/1798305844-aoWGxwSlQUrPKv9cm3FT68R0.png",
-      "image_local": "img/new_n99c1238fd876.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事業所は、看板を見た人に相談できる場所だと伝わるか――訪問看護の入口を訪ねる人の目で確かめる",
-      "url": "https://note.com/toyuki777/n/ndc34873c48c5",
-      "date": "Sun, 27 Dec 2026 02:18:26 +0900",
-      "image": "https://assets.st-note.com/img/1798305467-dDs3erEI0OfPXAQGxhayR2JB.png",
-      "image_local": "img/new_ndc34873c48c5.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】利用者の家で「どこで手を洗えば」と迷う職員に何を伝える？――ケアの前後で手指衛生の方法を決める",
-      "url": "https://note.com/toyuki777/n/nd034c657c340",
-      "date": "Sun, 27 Dec 2026 02:07:51 +0900",
-      "image": "https://assets.st-note.com/img/1798304837-0y9dIFwQGJc8XMbRoPe3Bafp.png",
-      "image_local": "img/new_nd034c657c340.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】利用者の名前を間違えた書類を出した職員は誰に伝える？――相手ごとに謝罪と訂正の手順を分ける",
-      "url": "https://note.com/toyuki777/n/n2db109357b6e",
-      "date": "Sun, 27 Dec 2026 02:01:16 +0900",
-      "image": "https://assets.st-note.com/img/1798304446-yfwlDH4PvModrNn8WCmUjS1e.png",
-      "image_local": "img/new_n2db109357b6e.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事業所は、誰が訪問しても必要な物を持って行けるか――訪問バッグの基本と利用者ごとの追加をそろえる",
-      "url": "https://note.com/toyuki777/n/nebe332652b97",
-      "date": "Sun, 27 Dec 2026 01:53:06 +0900",
-      "image": "https://assets.st-note.com/img/1798303956-qX381EdnRiWATFeBPb6LxkCm.png",
-      "image_local": "img/new_nebe332652b97.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事務所の郵便受けは、誰が毎日開けているか？――届いた書類を止めない受け取りを決める",
-      "url": "https://note.com/toyuki777/n/n3899d893772f",
-      "date": "Sun, 27 Dec 2026 01:45:49 +0900",
-      "image": "https://assets.st-note.com/img/1798303502-pLiO7PJTeX9M4s2jatlxYN5H.png",
-      "image_local": "img/new_n3899d893772f.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事務所のお茶代は、誰の財布から出ているか？――小さな出費の決め方が職員の不公平を防ぐ",
-      "url": "https://note.com/toyuki777/n/nef555396516f",
-      "date": "Sun, 27 Dec 2026 01:34:25 +0900",
-      "image": "https://assets.st-note.com/img/1798302828-YErsh7P3qHASuojfmCQKpFed.png",
-      "image_local": "img/new_nef555396516f.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事業所は、職員の呼び方で距離の差をつくっていないか――呼ぶ相手で変わる習慣を見直す",
-      "url": "https://note.com/toyuki777/n/ncf424ba5b8ed",
-      "date": "Sun, 27 Dec 2026 01:27:03 +0900",
-      "image": "https://assets.st-note.com/img/1798302388-n5j8vEP1aGlVygqTmDU2wifx.png"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】「子どもが熱を出しました」と朝に電話が来たら誰が動く？――訪問の代わりと連絡を管理者が引き受ける",
-      "url": "https://note.com/toyuki777/n/n77a958f8c23d",
-      "date": "Sun, 27 Dec 2026 01:19:46 +0900",
-      "image": "https://assets.st-note.com/img/1798301952-MNzx6DlVFJBcHp7w90by28md.png",
-      "image_local": "img/new_n77a958f8c23d.jpg"
-    },
-    {
-      "title": "【無料・深掘り｜経営の旅】うちの事業所は、朝礼にいない職員にも今日の変更を伝えられるか――朝に集まる目的から伝える内容を選ぶ",
-      "url": "https://note.com/toyuki777/n/nb9083c24530c",
-      "date": "Sun, 27 Dec 2026 01:11:04 +0900",
-      "image": "https://assets.st-note.com/img/1798301419-JtTXoSPWHzU4qhjDb01cwa3C.png",
-      "image_local": "img/new_nb9083c24530c.jpg"
     }
   ],
   "本": [
@@ -573,9 +559,159 @@
     "icon": "img/icon.jpg",
     "hero_alt": "「OT国試から、臨床へ。解剖・生理・運動学 × 症例の読み方」と書かれた、とゆきちゃんが机で学ぶイラスト"
   },
-  "公開記事数": 1546,
+  "公開記事数": 1562,
   "フォロワー数": 31,
   "新着30件": [
+    {
+      "キー": "n04dc7e20ef41",
+      "タイトル": "【無料・深掘り｜第2章 臨床の旅｜内部障害と生活管理】分かっているのに、朝の注射が抜ける――血糖測定・インスリン・足の観察・低血糖への備えを、生活の工程から分解する",
+      "URL": "https://note.com/toyuki777/n/n04dc7e20ef41",
+      "日付": "2026-12-30T08:24:38+09:00",
+      "画像": "https://assets.st-note.com/img/1798449593-GdI9BNoMsKyXOrEfmVnuqlbW.png",
+      "スキ": 0,
+      "章": "臨床",
+      "画像ローカル": "img/new_n04dc7e20ef41.jpg"
+    },
+    {
+      "キー": "nf3072d788918",
+      "タイトル": "【無料・深掘り｜第2章 臨床の旅｜神経難病とコミュニケーション】「まだ話せるから、今はいいです」――ALSの意思伝達支援を、話せるうちから段階的に準備する理由",
+      "URL": "https://note.com/toyuki777/n/nf3072d788918",
+      "日付": "2026-12-30T08:24:14+09:00",
+      "画像": "https://assets.st-note.com/img/1798446616-v2oDtgcSdBM1wCJOy4VzhjnE.png",
+      "スキ": 0,
+      "章": "臨床",
+      "画像ローカル": "img/new_nf3072d788918.jpg"
+    },
+    {
+      "キー": "nde5568c09ed2",
+      "タイトル": "【無料・深掘り｜第2章 臨床の旅｜骨折と生活再建】「靴下を履くのが一番こわい」――人工骨頭置換術後の脱臼肢位を生活動作に置き換え、恐れて動かなくなることも防ぐ",
+      "URL": "https://note.com/toyuki777/n/nde5568c09ed2",
+      "日付": "2026-12-30T08:23:21+09:00",
+      "画像": "https://assets.st-note.com/img/1798444176-BhnTrKaEwNdCpAlW0S7xLiYs.png",
+      "スキ": 2,
+      "章": "臨床",
+      "画像ローカル": "img/new_nde5568c09ed2.jpg"
+    },
+    {
+      "キー": "nf721576635bd",
+      "タイトル": "【無料・深掘り｜第1章 国試の旅｜地域作業療法学】手すりを付けたのに、なぜ使われないのか――介護保険の住宅改修と福祉用具の区別から、改修前の動作評価、寸法の考え方、使われない改修の失敗例までを読む",
+      "URL": "https://note.com/toyuki777/n/nf721576635bd",
+      "日付": "2026-12-30T08:23:06+09:00",
+      "画像": "https://assets.st-note.com/img/1798454062-USCowVZOs52Wpv0MP3ld7Fnx.png",
+      "スキ": 0,
+      "章": "国試",
+      "画像ローカル": "img/new_nf721576635bd.jpg"
+    },
+    {
+      "キー": "nc44ca2d27126",
+      "タイトル": "【無料・深掘り｜第1章 国試の旅｜中枢神経の障害と臨床医学】「話せない」と「わからない」は、同じ失語なのか――流暢さ・聴理解・復唱・呼称の四つの軸で失語の型を読み、病巣、構音障害との違い、質問の形と文字・絵の使い分けまでをつなぐ",
+      "URL": "https://note.com/toyuki777/n/nc44ca2d27126",
+      "日付": "2026-12-30T08:22:45+09:00",
+      "画像": "https://assets.st-note.com/img/1798451545-sLmhWkC6r9iTgND3KBj8t7Q0.png",
+      "スキ": 1,
+      "章": "国試",
+      "画像ローカル": "img/new_nc44ca2d27126.jpg"
+    },
+    {
+      "キー": "n6f08ecbf993c",
+      "タイトル": "【無料・深掘り｜第1章 国試の旅｜解剖学】腕を上げるのは、肩だけではない――四つの関節、肩甲上腕リズム、回旋筋腱板の作用と支配神経から、挙上の痛みと更衣・洗髪の困りごとまでを読む",
+      "URL": "https://note.com/toyuki777/n/n6f08ecbf993c",
+      "日付": "2026-12-30T08:22:31+09:00",
+      "画像": "https://assets.st-note.com/img/1798448514-9Vl48U7AGN1HRxQBTchgsiEw.png",
+      "スキ": 0,
+      "章": "国試",
+      "画像ローカル": "img/new_n6f08ecbf993c.jpg"
+    },
+    {
+      "キー": "n725a67537ddb",
+      "タイトル": "【無料・深掘り｜第1章 国試の旅｜精神障害と臨床医学】「元気を出して」は、なぜ届かないのか――うつ病と双極性障害の違いから、休養の保障、負荷の段階づけ、生活リズム、自殺リスクへの配慮、急がない復職までを読む",
+      "URL": "https://note.com/toyuki777/n/n725a67537ddb",
+      "日付": "2026-12-30T08:21:51+09:00",
+      "画像": "https://assets.st-note.com/img/1798445556-8TUon9jVgxe4BZR7W6rEpaiC.png",
+      "スキ": 1,
+      "章": "国試"
+    },
+    {
+      "キー": "nef59c476d0c6",
+      "タイトル": "【無料・深掘り｜第1章 国試の旅｜作業療法治療学】作業分析と段階づけは「難しさを調整する技術」だけなのか――工程・心身機能・環境・意味への分解から、段階づけと適応の違い、目的に合わせた選び方までを仕組みで読む",
+      "URL": "https://note.com/toyuki777/n/nef59c476d0c6",
+      "日付": "2026-12-30T08:21:38+09:00",
+      "画像": "https://assets.st-note.com/img/1798443179-lndhYJ1c8qCaWmROS04PwiLK.png",
+      "スキ": 0,
+      "章": "国試"
+    },
+    {
+      "キー": "na5fa0fe546d6",
+      "タイトル": "【無料・深掘り｜経営の旅】管理者が「新年の集まりに顔を出しませんか」と誘われたら誰と行く？――会った相手との次の連携につなげる",
+      "URL": "https://note.com/toyuki777/n/na5fa0fe546d6",
+      "日付": "2026-12-30T08:21:09+09:00",
+      "画像": "https://assets.st-note.com/img/1798455954-JOLuPtHMf9mdjNaVED64bn01.png",
+      "スキ": 0,
+      "章": "経営"
+    },
+    {
+      "キー": "nb60e0830ab92",
+      "タイトル": "【無料・深掘り｜経営の旅】「いつもストーブの前で干している」と言われたら、職員はどう動く？――洗濯物の火災リスクをその場で伝える",
+      "URL": "https://note.com/toyuki777/n/nb60e0830ab92",
+      "日付": "2026-12-30T08:20:37+09:00",
+      "画像": "https://assets.st-note.com/img/1798453025-b3x6OPIEJVvkdDXsyRrFZG9j.png",
+      "スキ": 1,
+      "章": "経営"
+    },
+    {
+      "キー": "n2accc9cac7d9",
+      "タイトル": "【無料・深掘り｜経営の旅】家族に「インフルエンザでした」と言われたら訪問は誰が決める？――電話のあとも必要なケアをつなぐ",
+      "URL": "https://note.com/toyuki777/n/n2accc9cac7d9",
+      "日付": "2026-12-30T08:20:24+09:00",
+      "画像": "https://assets.st-note.com/img/1798450189-eihH63wBk8DMAxqrJgjtOESG.png",
+      "スキ": 0,
+      "章": "経営"
+    },
+    {
+      "キー": "n8c01c672cde5",
+      "タイトル": "【無料・深掘り｜経営の旅】取引先に「来月から値上げします」と言われたら誰が比べる？――年間の増額を返答と予算に使う",
+      "URL": "https://note.com/toyuki777/n/n8c01c672cde5",
+      "日付": "2026-12-30T08:20:10+09:00",
+      "画像": "https://assets.st-note.com/img/1798447117-TdO17CoNzHmk2rhG6JYyQpL5.png",
+      "スキ": 0,
+      "章": "経営"
+    },
+    {
+      "キー": "n3aa77663d6fa",
+      "タイトル": "【無料・深掘り｜経営の旅】「私ばかり年末年始に出ている」と言われたら何を返す？――勤務の記録から手当と休みを決める",
+      "URL": "https://note.com/toyuki777/n/n3aa77663d6fa",
+      "日付": "2026-12-30T08:19:55+09:00",
+      "画像": "https://assets.st-note.com/img/1798444685-WVySxHmEn07oZruv13qb45LM.png",
+      "スキ": 0,
+      "章": "経営"
+    },
+    {
+      "キー": "n1c2829b5af33",
+      "タイトル": "【有料・深掘り｜経営の旅】「看護師が採れない」と言う前に、管理者は職員と何を確かめる？――求人倍率と応募記録で採用条件を見直す",
+      "URL": "https://note.com/toyuki777/n/n1c2829b5af33",
+      "日付": "2026-12-30T08:17:34+09:00",
+      "画像": "https://assets.st-note.com/img/1798442239-5IghV1Ewdk2b69WcMjLisJ8n.png",
+      "スキ": 1,
+      "章": "経営"
+    },
+    {
+      "キー": "n99ce5924f342",
+      "タイトル": "【無料・深掘り｜経営の旅】職員が「いつものタイヤで大丈夫」と言ったら、誰が装備を確かめる？――雪道で使う車の備えを決まりにする",
+      "URL": "https://note.com/toyuki777/n/n99ce5924f342",
+      "日付": "2026-12-30T08:12:09+09:00",
+      "画像": "https://assets.st-note.com/img/1798440572-Cc9NGrZEWBsVP0Q736UlwTim.png",
+      "スキ": 1,
+      "章": "経営"
+    },
+    {
+      "キー": "ne7a69b20b125",
+      "タイトル": "【無料・深掘り｜経営の旅】看取りが近い利用者がいる休み前、管理者は当番にどこまで任せる？――相談する場面を先にそろえる",
+      "URL": "https://note.com/toyuki777/n/ne7a69b20b125",
+      "日付": "2026-12-30T08:08:59+09:00",
+      "画像": "https://assets.st-note.com/img/1798411526-ifZq2JwQFm9PVkn8g1BTNsW4.png",
+      "スキ": 0,
+      "章": "経営"
+    },
     {
       "キー": "nc76f07a7215c",
       "タイトル": "【無料・深掘り｜経営の旅】職員に「源泉徴収票の年収が少ない」と言われたら、誰が説明する？――疑問のある欄から給与の一年を確かめる",
@@ -712,168 +848,55 @@
       "スキ": 0,
       "章": "経営",
       "画像ローカル": "img/new_n04845f8abf27.jpg"
-    },
-    {
-      "キー": "n5788247e4efd",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの忘年会は、当番の職員もねぎらえているか？――職員の希望を聞く役から決める",
-      "URL": "https://note.com/toyuki777/n/n5788247e4efd",
-      "日付": "2026-12-28T00:19:39+09:00",
-      "画像": "https://assets.st-note.com/img/1798384723-wvl4fPpZUIz1ku2AWO7be3Bg.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n5788247e4efd.jpg"
-    },
-    {
-      "キー": "n99c1238fd876",
-      "タイトル": "【無料・深掘り｜経営の旅】訪問中に自転車がパンクした職員を誰が助ける？――次の訪問と代わりの足は事業所で引き受ける",
-      "URL": "https://note.com/toyuki777/n/n99c1238fd876",
-      "日付": "2026-12-28T00:13:10+09:00",
-      "画像": "https://assets.st-note.com/img/1798305844-aoWGxwSlQUrPKv9cm3FT68R0.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n99c1238fd876.jpg"
-    },
-    {
-      "キー": "ndc34873c48c5",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事業所は、看板を見た人に相談できる場所だと伝わるか――訪問看護の入口を訪ねる人の目で確かめる",
-      "URL": "https://note.com/toyuki777/n/ndc34873c48c5",
-      "日付": "2026-12-27T02:18:26+09:00",
-      "画像": "https://assets.st-note.com/img/1798305467-dDs3erEI0OfPXAQGxhayR2JB.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_ndc34873c48c5.jpg"
-    },
-    {
-      "キー": "nd034c657c340",
-      "タイトル": "【無料・深掘り｜経営の旅】利用者の家で「どこで手を洗えば」と迷う職員に何を伝える？――ケアの前後で手指衛生の方法を決める",
-      "URL": "https://note.com/toyuki777/n/nd034c657c340",
-      "日付": "2026-12-27T02:07:51+09:00",
-      "画像": "https://assets.st-note.com/img/1798304837-0y9dIFwQGJc8XMbRoPe3Bafp.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_nd034c657c340.jpg"
-    },
-    {
-      "キー": "n2db109357b6e",
-      "タイトル": "【無料・深掘り｜経営の旅】利用者の名前を間違えた書類を出した職員は誰に伝える？――相手ごとに謝罪と訂正の手順を分ける",
-      "URL": "https://note.com/toyuki777/n/n2db109357b6e",
-      "日付": "2026-12-27T02:01:16+09:00",
-      "画像": "https://assets.st-note.com/img/1798304446-yfwlDH4PvModrNn8WCmUjS1e.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n2db109357b6e.jpg"
-    },
-    {
-      "キー": "nebe332652b97",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事業所は、誰が訪問しても必要な物を持って行けるか――訪問バッグの基本と利用者ごとの追加をそろえる",
-      "URL": "https://note.com/toyuki777/n/nebe332652b97",
-      "日付": "2026-12-27T01:53:06+09:00",
-      "画像": "https://assets.st-note.com/img/1798303956-qX381EdnRiWATFeBPb6LxkCm.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_nebe332652b97.jpg"
-    },
-    {
-      "キー": "n3899d893772f",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事務所の郵便受けは、誰が毎日開けているか？――届いた書類を止めない受け取りを決める",
-      "URL": "https://note.com/toyuki777/n/n3899d893772f",
-      "日付": "2026-12-27T01:45:49+09:00",
-      "画像": "https://assets.st-note.com/img/1798303502-pLiO7PJTeX9M4s2jatlxYN5H.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n3899d893772f.jpg"
-    },
-    {
-      "キー": "nef555396516f",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事務所のお茶代は、誰の財布から出ているか？――小さな出費の決め方が職員の不公平を防ぐ",
-      "URL": "https://note.com/toyuki777/n/nef555396516f",
-      "日付": "2026-12-27T01:34:25+09:00",
-      "画像": "https://assets.st-note.com/img/1798302828-YErsh7P3qHASuojfmCQKpFed.png",
-      "スキ": 3,
-      "章": "経営",
-      "画像ローカル": "img/new_nef555396516f.jpg"
-    },
-    {
-      "キー": "ncf424ba5b8ed",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事業所は、職員の呼び方で距離の差をつくっていないか――呼ぶ相手で変わる習慣を見直す",
-      "URL": "https://note.com/toyuki777/n/ncf424ba5b8ed",
-      "日付": "2026-12-27T01:27:03+09:00",
-      "画像": "https://assets.st-note.com/img/1798302388-n5j8vEP1aGlVygqTmDU2wifx.png",
-      "スキ": 0,
-      "章": "経営"
-    },
-    {
-      "キー": "n77a958f8c23d",
-      "タイトル": "【無料・深掘り｜経営の旅】「子どもが熱を出しました」と朝に電話が来たら誰が動く？――訪問の代わりと連絡を管理者が引き受ける",
-      "URL": "https://note.com/toyuki777/n/n77a958f8c23d",
-      "日付": "2026-12-27T01:19:46+09:00",
-      "画像": "https://assets.st-note.com/img/1798301952-MNzx6DlVFJBcHp7w90by28md.png",
-      "スキ": 1,
-      "章": "経営",
-      "画像ローカル": "img/new_n77a958f8c23d.jpg"
-    },
-    {
-      "キー": "nb9083c24530c",
-      "タイトル": "【無料・深掘り｜経営の旅】うちの事業所は、朝礼にいない職員にも今日の変更を伝えられるか――朝に集まる目的から伝える内容を選ぶ",
-      "URL": "https://note.com/toyuki777/n/nb9083c24530c",
-      "日付": "2026-12-27T01:11:04+09:00",
-      "画像": "https://assets.st-note.com/img/1798301419-JtTXoSPWHzU4qhjDb01cwa3C.png",
-      "スキ": 1,
-      "章": "経営",
-      "画像ローカル": "img/new_nb9083c24530c.jpg"
-    },
-    {
-      "キー": "na620f26f5635",
-      "タイトル": "【無料・深掘り｜経営の旅】最後に事務所を出る職員は、どこまで確かめているか？――戸締まりを迷わず終えられる形にする",
-      "URL": "https://note.com/toyuki777/n/na620f26f5635",
-      "日付": "2026-12-27T00:59:32+09:00",
-      "画像": "https://assets.st-note.com/img/1798300729-7Y3OgLvVKuoM4SnbfchGxIe2.png",
-      "スキ": 1,
-      "章": "経営",
-      "画像ローカル": "img/new_na620f26f5635.jpg"
-    },
-    {
-      "キー": "n1823d40bbead",
-      "タイトル": "【無料・深掘り｜経営の旅】近所の人に「車の出入りがうるさい」と言われたら？――変えたことを伝えに行くまでを対応にする",
-      "URL": "https://note.com/toyuki777/n/n1823d40bbead",
-      "日付": "2026-12-27T00:51:56+09:00",
-      "画像": "https://assets.st-note.com/img/1798300273-jlhna4R7ewM5KXfNUJDgquA2.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n1823d40bbead.jpg"
-    },
-    {
-      "キー": "nb2a785ed65b1",
-      "タイトル": "【無料・深掘り｜経営の旅】手袋がないと気づいた職員は、誰に補充を頼むか――数える役と注文する役をつなぐ",
-      "URL": "https://note.com/toyuki777/n/nb2a785ed65b1",
-      "日付": "2026-12-27T00:44:13+09:00",
-      "画像": "https://assets.st-note.com/img/1798299789-AwF3d5QH8hSBokWg2XDsLfJj.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_nb2a785ed65b1.jpg"
-    },
-    {
-      "キー": "n0ccb0ebf6c16",
-      "タイトル": "【無料・深掘り｜経営の旅】雨の日の訪問で職員が濡れていたら、どう上がるか――玄関で濡れた物を分ける手順をそろえる",
-      "URL": "https://note.com/toyuki777/n/n0ccb0ebf6c16",
-      "日付": "2026-12-27T00:28:57+09:00",
-      "画像": "https://assets.st-note.com/img/1798298887-erB6aDWsTESuHV7ftwQ0JXig.png",
-      "スキ": 0,
-      "章": "経営",
-      "画像ローカル": "img/new_n0ccb0ebf6c16.jpg"
-    },
-    {
-      "キー": "n09f163b93b94",
-      "タイトル": "【無料・深掘り｜経営の旅】訪問の合間、職員はどこで昼を食べているか？――事務所に戻れない日の休憩場所を先に決める",
-      "URL": "https://note.com/toyuki777/n/n09f163b93b94",
-      "日付": "2026-12-27T00:13:59+09:00",
-      "画像": "https://assets.st-note.com/img/1798297985-wmeiTx9FnpDzujyNbs4fUacH.png",
-      "スキ": 1,
-      "章": "経営"
     }
   ],
   "章ごとの新着": {
     "国試": [
+      {
+        "キー": "nf721576635bd",
+        "タイトル": "【無料・深掘り｜第1章 国試の旅｜地域作業療法学】手すりを付けたのに、なぜ使われないのか――介護保険の住宅改修と福祉用具の区別から、改修前の動作評価、寸法の考え方、使われない改修の失敗例までを読む",
+        "URL": "https://note.com/toyuki777/n/nf721576635bd",
+        "日付": "2026-12-30T08:23:06+09:00",
+        "画像": "https://assets.st-note.com/img/1798454062-USCowVZOs52Wpv0MP3ld7Fnx.png",
+        "スキ": 0,
+        "章": "国試"
+      },
+      {
+        "キー": "nc44ca2d27126",
+        "タイトル": "【無料・深掘り｜第1章 国試の旅｜中枢神経の障害と臨床医学】「話せない」と「わからない」は、同じ失語なのか――流暢さ・聴理解・復唱・呼称の四つの軸で失語の型を読み、病巣、構音障害との違い、質問の形と文字・絵の使い分けまでをつなぐ",
+        "URL": "https://note.com/toyuki777/n/nc44ca2d27126",
+        "日付": "2026-12-30T08:22:45+09:00",
+        "画像": "https://assets.st-note.com/img/1798451545-sLmhWkC6r9iTgND3KBj8t7Q0.png",
+        "スキ": 1,
+        "章": "国試"
+      },
+      {
+        "キー": "n6f08ecbf993c",
+        "タイトル": "【無料・深掘り｜第1章 国試の旅｜解剖学】腕を上げるのは、肩だけではない――四つの関節、肩甲上腕リズム、回旋筋腱板の作用と支配神経から、挙上の痛みと更衣・洗髪の困りごとまでを読む",
+        "URL": "https://note.com/toyuki777/n/n6f08ecbf993c",
+        "日付": "2026-12-30T08:22:31+09:00",
+        "画像": "https://assets.st-note.com/img/1798448514-9Vl48U7AGN1HRxQBTchgsiEw.png",
+        "スキ": 0,
+        "章": "国試"
+      },
+      {
+        "キー": "n725a67537ddb",
+        "タイトル": "【無料・深掘り｜第1章 国試の旅｜精神障害と臨床医学】「元気を出して」は、なぜ届かないのか――うつ病と双極性障害の違いから、休養の保障、負荷の段階づけ、生活リズム、自殺リスクへの配慮、急がない復職までを読む",
+        "URL": "https://note.com/toyuki777/n/n725a67537ddb",
+        "日付": "2026-12-30T08:21:51+09:00",
+        "画像": "https://assets.st-note.com/img/1798445556-8TUon9jVgxe4BZR7W6rEpaiC.png",
+        "スキ": 1,
+        "章": "国試"
+      },
+      {
+        "キー": "nef59c476d0c6",
+        "タイトル": "【無料・深掘り｜第1章 国試の旅｜作業療法治療学】作業分析と段階づけは「難しさを調整する技術」だけなのか――工程・心身機能・環境・意味への分解から、段階づけと適応の違い、目的に合わせた選び方までを仕組みで読む",
+        "URL": "https://note.com/toyuki777/n/nef59c476d0c6",
+        "日付": "2026-12-30T08:21:38+09:00",
+        "画像": "https://assets.st-note.com/img/1798443179-lndhYJ1c8qCaWmROS04PwiLK.png",
+        "スキ": 0,
+        "章": "国試"
+      },
       {
         "キー": "n926cf581ee7f",
         "タイトル": "【無料・深掘り｜第1章 国試の旅｜老年期・排尿】夜間頻尿は「寝る前の水の飲みすぎ」だけ？――夜の尿の量、ためられる量、眠りの三つに分けて読む",
@@ -900,54 +923,36 @@
         "画像": "https://assets.st-note.com/production/uploads/images/350854838/rectangle_large_type_2_1958daffa384dc16ccd3c8c7ea8a318e.png?fit=bounds&quality=85&width=1280",
         "スキ": 0,
         "章": "国試"
-      },
-      {
-        "キー": "n68b7f9196020",
-        "タイトル": "【無料・深掘り｜第1章 国試の旅｜骨関節・内部（皮膚）】皮脂欠乏症（乾皮症）の冬のかゆみは「年のせい」だけ？――乾いた角層がかゆみを呼ぶしくみから読む",
-        "URL": "https://note.com/toyuki777/n/n68b7f9196020",
-        "日付": "2026-12-17T04:42:39+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350847583/rectangle_large_type_2_a27ec4b7929932a4ee839a78482a4b5e.png?fit=bounds&quality=85&width=1280",
-        "スキ": 1,
-        "章": "国試"
-      },
-      {
-        "キー": "n7f881edcc33d",
-        "タイトル": "【無料・深掘り｜第1章 国試の旅｜中枢神経障害作業療法学】ゲルストマン症候群は、なぜ四つの症状を一組で読むのか――手指失認、左右失認、失書、失算と角回",
-        "URL": "https://note.com/toyuki777/n/n7f881edcc33d",
-        "日付": "2026-12-16T12:47:16+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350505010/rectangle_large_type_2_24f10fa08a4d53a0e84b53b1c3722a30.png?fit=bounds&quality=85&width=1280",
-        "スキ": 0,
-        "章": "国試"
-      },
-      {
-        "キー": "n596a3c897711",
-        "タイトル": "【無料・深掘り｜第1章 国試の旅｜精神障害と臨床医学】炭酸リチウムは、なぜ「脱水」と「痛み止め」に弱いのか――治療域の狭さ、中毒の初期症状、作業療法での気づきと報告",
-        "URL": "https://note.com/toyuki777/n/n596a3c897711",
-        "日付": "2026-12-16T11:44:52+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350474046/rectangle_large_type_2_a5b2c1cdf08a6d61fed3248126e0ff20.png?fit=bounds&quality=85&width=1280",
-        "スキ": 3,
-        "章": "国試"
-      },
-      {
-        "キー": "n009a8869718e",
-        "タイトル": "【無料・深掘り｜第1章 国試の旅｜作業療法評価学】ペグを使う巧緻性検査は、何を数えているのか――パーデューペグボードと9穴ペグテスト、個数と時間の読み分け",
-        "URL": "https://note.com/toyuki777/n/n009a8869718e",
-        "日付": "2026-12-16T10:44:23+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350448799/rectangle_large_type_2_9442b386e4816b61ae9c70d8eb1be4f8.png?fit=bounds&quality=85&width=1280",
-        "スキ": 0,
-        "章": "国試"
-      },
-      {
-        "キー": "ne2bb6ae9b09c",
-        "タイトル": "【無料・深掘り｜第1章 国試の旅｜骨関節障害と臨床医学】肩鎖関節脱臼は、なぜ「どの靭帯まで切れたか」で読むのか――Tossy分類とRockwood分類、保存と手術の分かれ目、肩の動かし始め",
-        "URL": "https://note.com/toyuki777/n/ne2bb6ae9b09c",
-        "日付": "2026-12-16T10:33:59+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350444115/rectangle_large_type_2_490deba364b6143e9b0cd1f731a2b391.png?fit=bounds&quality=85&width=1280",
-        "スキ": 1,
-        "章": "国試"
       }
     ],
     "臨床": [
+      {
+        "キー": "n04dc7e20ef41",
+        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜内部障害と生活管理】分かっているのに、朝の注射が抜ける――血糖測定・インスリン・足の観察・低血糖への備えを、生活の工程から分解する",
+        "URL": "https://note.com/toyuki777/n/n04dc7e20ef41",
+        "日付": "2026-12-30T08:24:38+09:00",
+        "画像": "https://assets.st-note.com/img/1798449593-GdI9BNoMsKyXOrEfmVnuqlbW.png",
+        "スキ": 0,
+        "章": "臨床"
+      },
+      {
+        "キー": "nf3072d788918",
+        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜神経難病とコミュニケーション】「まだ話せるから、今はいいです」――ALSの意思伝達支援を、話せるうちから段階的に準備する理由",
+        "URL": "https://note.com/toyuki777/n/nf3072d788918",
+        "日付": "2026-12-30T08:24:14+09:00",
+        "画像": "https://assets.st-note.com/img/1798446616-v2oDtgcSdBM1wCJOy4VzhjnE.png",
+        "スキ": 0,
+        "章": "臨床"
+      },
+      {
+        "キー": "nde5568c09ed2",
+        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜骨折と生活再建】「靴下を履くのが一番こわい」――人工骨頭置換術後の脱臼肢位を生活動作に置き換え、恐れて動かなくなることも防ぐ",
+        "URL": "https://note.com/toyuki777/n/nde5568c09ed2",
+        "日付": "2026-12-30T08:23:21+09:00",
+        "画像": "https://assets.st-note.com/img/1798444176-BhnTrKaEwNdCpAlW0S7xLiYs.png",
+        "スキ": 2,
+        "章": "臨床"
+      },
       {
         "キー": "n9fb819c5d7cc",
         "タイトル": "【無料・深掘り｜第2章 臨床の旅｜精神・不安】「人が多いと息が苦しくなるから、買い物は全部ネットにする」――買い物を工程に分けて、止まる所を見つける",
@@ -992,105 +997,78 @@
         "画像": "https://assets.st-note.com/production/uploads/images/350855022/rectangle_large_type_2_42d22fe09768b8c74b16fb4697f0c008.png?fit=bounds&quality=85&width=1280",
         "スキ": 1,
         "章": "臨床"
-      },
-      {
-        "キー": "n88c702b3af5f",
-        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜高齢・認知症】「年越しそばは、もういいよ」――ゆでて食べる工程のどこで止まるかを見る",
-        "URL": "https://note.com/toyuki777/n/n88c702b3af5f",
-        "日付": "2026-12-17T04:43:54+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350847741/rectangle_large_type_2_334c7a1b8bf6fa7db92cb170f729190f.png?fit=bounds&quality=85&width=1280",
-        "スキ": 0,
-        "章": "臨床"
-      },
-      {
-        "キー": "nff26bc168169",
-        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜統合失調症と地域の暮らし】「ゴミの日が分からなくて、袋が玄関に積み上がっていく」――一人暮らしのゴミ出しと近所づきあいを、生活の流れから整える",
-        "URL": "https://note.com/toyuki777/n/nff26bc168169",
-        "日付": "2026-12-17T03:45:08+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350842738/rectangle_large_type_2_a45183924740a4f94dbd51704e6d4085.png?fit=bounds&quality=85&width=1280",
-        "スキ": 2,
-        "章": "臨床"
-      },
-      {
-        "キー": "n3fa35ee9b800",
-        "タイトル": "【無料・深掘り｜第2章 臨床の旅｜がんの放射線治療と通院】「毎日通うって、思っていたより大変で」――平日毎日の通院を数週間続ける人の暮らしを、疲れと時間、家事、仕事、移動から整える",
-        "URL": "https://note.com/toyuki777/n/n3fa35ee9b800",
-        "日付": "2026-12-17T03:42:25+09:00",
-        "画像": "https://assets.st-note.com/production/uploads/images/350842455/rectangle_large_type_2_6cd0c251fffb1fcd978c12a7e8ebba19.png?fit=bounds&quality=85&width=1280",
-        "スキ": 2,
-        "章": "臨床"
       }
     ],
     "経営": [
       {
-        "キー": "nc76f07a7215c",
-        "タイトル": "【無料・深掘り｜経営の旅】職員に「源泉徴収票の年収が少ない」と言われたら、誰が説明する？――疑問のある欄から給与の一年を確かめる",
-        "URL": "https://note.com/toyuki777/n/nc76f07a7215c",
-        "日付": "2026-12-28T07:38:31+09:00",
-        "画像": "https://assets.st-note.com/img/1798411082-cLS0HZD86MCoXTbuNtwfPYQO.png",
-        "スキ": 4,
-        "章": "経営"
-      },
-      {
-        "キー": "n991437cd9518",
-        "タイトル": "【無料・深掘り｜経営の旅】雪の朝に「行けます」と答えた職員を、そのまま訪問に出してよい？――訪問ごとの変更を管理者が決めて伝える",
-        "URL": "https://note.com/toyuki777/n/n991437cd9518",
-        "日付": "2026-12-28T07:28:08+09:00",
-        "画像": "https://assets.st-note.com/img/1798410457-scaMSzoO0gy2I4tEnxYqrDCp.png",
-        "スキ": 2,
-        "章": "経営"
-      },
-      {
-        "キー": "n135eced87960",
-        "タイトル": "【無料・深掘り｜経営の旅】訪問先で利用者が吐いたら、次の家へ行ってよいのか――片づけから訪問再開までを管理者が引き受ける",
-        "URL": "https://note.com/toyuki777/n/n135eced87960",
-        "日付": "2026-12-28T07:21:01+09:00",
-        "画像": "https://assets.st-note.com/img/1798410025-H5IpbxaQm8nzW3hKDLtcSjil.png",
+        "キー": "na5fa0fe546d6",
+        "タイトル": "【無料・深掘り｜経営の旅】管理者が「新年の集まりに顔を出しませんか」と誘われたら誰と行く？――会った相手との次の連携につなげる",
+        "URL": "https://note.com/toyuki777/n/na5fa0fe546d6",
+        "日付": "2026-12-30T08:21:09+09:00",
+        "画像": "https://assets.st-note.com/img/1798455954-JOLuPtHMf9mdjNaVED64bn01.png",
         "スキ": 0,
         "章": "経営"
       },
       {
-        "キー": "ne8b1cd2d56ff",
-        "タイトル": "【無料・深掘り｜経営の旅】利用者から年賀状が届いたら、職員は誰の名前で返事を出す？――気持ちを受け取り自宅の住所を守る",
-        "URL": "https://note.com/toyuki777/n/ne8b1cd2d56ff",
-        "日付": "2026-12-28T07:11:29+09:00",
-        "画像": "https://assets.st-note.com/img/1798409457-Bx8ri9GzthVTvNLKgSAkyXWQ.png",
-        "スキ": 0,
-        "章": "経営"
-      },
-      {
-        "キー": "nf9828deb6709",
-        "タイトル": "【無料・深掘り｜経営の旅】職員に「電気代が高いから節約して」と言う前に、何を見る？――寒い事務所で削らない費用を決める",
-        "URL": "https://note.com/toyuki777/n/nf9828deb6709",
-        "日付": "2026-12-28T07:02:06+09:00",
-        "画像": "https://assets.st-note.com/img/1798408891-q5zlZx4FrSW0uonfBwkAbjJU.png",
-        "スキ": 0,
-        "章": "経営"
-      },
-      {
-        "キー": "na368d2fe8f60",
-        "タイトル": "【無料・深掘り｜経営の旅】仕事始めの朝、管理者は当番だった職員に何と声をかける？――休み中の対応を聞いてから伝える",
-        "URL": "https://note.com/toyuki777/n/na368d2fe8f60",
-        "日付": "2026-12-28T06:52:28+09:00",
-        "画像": "https://assets.st-note.com/img/1798408304-qvkZasIWDoJYePlKOEx1L0pu.png",
+        "キー": "nb60e0830ab92",
+        "タイトル": "【無料・深掘り｜経営の旅】「いつもストーブの前で干している」と言われたら、職員はどう動く？――洗濯物の火災リスクをその場で伝える",
+        "URL": "https://note.com/toyuki777/n/nb60e0830ab92",
+        "日付": "2026-12-30T08:20:37+09:00",
+        "画像": "https://assets.st-note.com/img/1798453025-b3x6OPIEJVvkdDXsyRrFZG9j.png",
         "スキ": 1,
         "章": "経営"
       },
       {
-        "キー": "n2986c2b345e7",
-        "タイトル": "【無料・深掘り｜経営の旅】職員が年始のあいさつに行くとき、相手に何を伝えて帰る？――交わした情報を事業所に残す",
-        "URL": "https://note.com/toyuki777/n/n2986c2b345e7",
-        "日付": "2026-12-28T06:44:19+09:00",
-        "画像": "https://assets.st-note.com/img/1798407818-BG3E2hJQZY6n7SxyPpz0csg5.png",
+        "キー": "n2accc9cac7d9",
+        "タイトル": "【無料・深掘り｜経営の旅】家族に「インフルエンザでした」と言われたら訪問は誰が決める？――電話のあとも必要なケアをつなぐ",
+        "URL": "https://note.com/toyuki777/n/n2accc9cac7d9",
+        "日付": "2026-12-30T08:20:24+09:00",
+        "画像": "https://assets.st-note.com/img/1798450189-eihH63wBk8DMAxqrJgjtOESG.png",
         "スキ": 0,
         "章": "経営"
       },
       {
-        "キー": "n0c2ae167983a",
-        "タイトル": "【無料・深掘り｜経営の旅】「事務所が荒らされている」と電話が来たら、誰が動く？――盗難発見後の1時間を三つの役割に分ける",
-        "URL": "https://note.com/toyuki777/n/n0c2ae167983a",
-        "日付": "2026-12-28T06:32:07+09:00",
-        "画像": "https://assets.st-note.com/img/1798407090-7CndyowgTObhik41cmjIJ0xD.png",
+        "キー": "n8c01c672cde5",
+        "タイトル": "【無料・深掘り｜経営の旅】取引先に「来月から値上げします」と言われたら誰が比べる？――年間の増額を返答と予算に使う",
+        "URL": "https://note.com/toyuki777/n/n8c01c672cde5",
+        "日付": "2026-12-30T08:20:10+09:00",
+        "画像": "https://assets.st-note.com/img/1798447117-TdO17CoNzHmk2rhG6JYyQpL5.png",
+        "スキ": 0,
+        "章": "経営"
+      },
+      {
+        "キー": "n3aa77663d6fa",
+        "タイトル": "【無料・深掘り｜経営の旅】「私ばかり年末年始に出ている」と言われたら何を返す？――勤務の記録から手当と休みを決める",
+        "URL": "https://note.com/toyuki777/n/n3aa77663d6fa",
+        "日付": "2026-12-30T08:19:55+09:00",
+        "画像": "https://assets.st-note.com/img/1798444685-WVySxHmEn07oZruv13qb45LM.png",
+        "スキ": 0,
+        "章": "経営"
+      },
+      {
+        "キー": "n1c2829b5af33",
+        "タイトル": "【有料・深掘り｜経営の旅】「看護師が採れない」と言う前に、管理者は職員と何を確かめる？――求人倍率と応募記録で採用条件を見直す",
+        "URL": "https://note.com/toyuki777/n/n1c2829b5af33",
+        "日付": "2026-12-30T08:17:34+09:00",
+        "画像": "https://assets.st-note.com/img/1798442239-5IghV1Ewdk2b69WcMjLisJ8n.png",
+        "スキ": 1,
+        "章": "経営"
+      },
+      {
+        "キー": "n99ce5924f342",
+        "タイトル": "【無料・深掘り｜経営の旅】職員が「いつものタイヤで大丈夫」と言ったら、誰が装備を確かめる？――雪道で使う車の備えを決まりにする",
+        "URL": "https://note.com/toyuki777/n/n99ce5924f342",
+        "日付": "2026-12-30T08:12:09+09:00",
+        "画像": "https://assets.st-note.com/img/1798440572-Cc9NGrZEWBsVP0Q736UlwTim.png",
+        "スキ": 1,
+        "章": "経営"
+      },
+      {
+        "キー": "ne7a69b20b125",
+        "タイトル": "【無料・深掘り｜経営の旅】看取りが近い利用者がいる休み前、管理者は当番にどこまで任せる？――相談する場面を先にそろえる",
+        "URL": "https://note.com/toyuki777/n/ne7a69b20b125",
+        "日付": "2026-12-30T08:08:59+09:00",
+        "画像": "https://assets.st-note.com/img/1798411526-ifZq2JwQFm9PVkn8g1BTNsW4.png",
         "スキ": 0,
         "章": "経営"
       }
