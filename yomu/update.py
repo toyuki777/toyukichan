@@ -44,7 +44,8 @@ def wanted(n):
                 and n.get('name') and not guide_page(n['name'].strip()) and len(n.get('body') or '') > 3000)
 
 KINDS = ('入門', '詳説', '実践', '深掘り', '全体像', '総論', '専門推論')
-REFHEAD = re.compile(r'^(参考資料|参考文献|根拠・参考資料|根拠・理論と使い方|根拠と記事の位置づけ)([・、と].{0,16})?\d?$')
+REFHEAD = re.compile(r'^(参考資料|参考文献|根拠・参考資料|根拠・理論と使い方|根拠と記事の位置づけ)([・、と].{0,24})?\d?$')
+SECREF = re.compile(r'(?<![\d.．])第?\d{1,2}[節章](?!\s*(?:国試|臨床|経営|コラム)の旅)|(?<![\d.．第])\d{1,2}．(?=[でにのと]\w)')   # 本文が節や章を番号で指している所（「第9節」「7節で」「（6章）」「3．で」）
 def names(title):
     """題名を、分野・題・添え書き・種類に分ける。題名の付け方は時期によって違う。"""
     tg = re.match(r'^[【〖]([^】〗]*)[】〗]\s*(?=.)', title); tag = tg[1] if tg else ''; bt = title[tg.end():] if tg else title; g = ''
@@ -68,26 +69,28 @@ def parse(n):
     L = [x for x in L if x[0] == 'I' or not nav(x)]
     land = land_of(title)
     # 出典より前と後ろに分ける
-    ref = next((i for i in range(len(L) - 1, -1, -1) if L[i][0] != 'I' and REFHEAD.match(re.sub(r'^\d{1,2}[．.]\s*', '', L[i][1]))), len(L))
+    at = [i for i, x in enumerate(L) if x[0] != 'I' and REFHEAD.match(re.sub(r'^\d{1,2}[．.]\s*', '', x[1]))]
+    ref = max([i for i in at if L[i][0] == 'H2'] or at or [len(L)])   # 大見出しを優先する。本文の中の「参考資料1」のような行を、出典の始まりと取り違えない
     end = next((i for i in range(ref + 1, len(L)) if L[i][0] == 'H2'), len(L))   # 出典のあとに、また見出しが来る記事がある
     main, tail = L[:ref] + L[end:], []
     for k, t, a in L[ref + 1:end]:
-        if k != 'I': tail.append(t + ''.join(' ' + u for u in dict.fromkeys(u for _, u in a) if u not in t))   # 出典の行き先が文字に出ていなければ、添える
+        if k != 'I' and not re.match(r'^参考資料\s*\d{1,2}$', t): tail.append(t + ''.join(' ' + u for u in dict.fromkeys(u for _, u in a) if u not in t))   # 出典の行き先が文字に出ていなければ、添える
     def body(part):
         out, run = [], []
         def close():
             if run: out.extend(kiji.blocks(run, True)); run.clear()
         for k, t, _ in part:
             if k == 'I': close(); out.append(['i'] + t)
-            elif out and not run and out[-1][0] == 'i' and re.match(r'^イラスト[：:]', t): out[-1][5] = out[-1][5] or t
+            elif out and not run and out[-1][0] == 'i' and re.match(r'^(イラスト|画像)[：:]', t): out[-1][5] = out[-1][5] or t
             elif k == 'H3': close(); out.append(['h', t])
             elif k == 'Q': close(); out.append(['q', t])
             else: run.append(t)
-        close(); out, miss = kiji.linked(part, out); lost[0] += miss; return out
+        close(); out = kiji.quizzes(out); out, miss = kiji.linked(part, out); lost[0] += miss; return out
     H = [i for i, x in enumerate(main) if x[0] == 'H2']; lost = [0]
     if len(H) < 2: H = kiji.find_heads(['' if k == 'I' else t for k, t, _ in main]) or H
     cut = H + [len(main)]
-    sec = [[re.sub(r'^\d{1,2}[．.]\s*', '', main[a][1]), body(main[a + 1:b])] for a, b in zip(cut, cut[1:])]
+    keep = any(k not in ('I', 'H2') and SECREF.search(t) for k, t, _ in main)   # 本文が「第9節」などと番号で指す記事は、見出しの番号を残す
+    sec = [[main[a][1] if keep else re.sub(r'^\d{1,2}[．.]\s*', '', main[a][1]), body(main[a + 1:b])] for a, b in zip(cut, cut[1:])]
     items, rest = kiji.refs(tail)
     chars = sum(len(t) for k, t, _ in main if k != 'I')
     rec = dict(i=n['key'], l=land, d=(n.get('publish_at') or '')[:16], s=s1, r=s2, g=g, v=kind,
@@ -104,6 +107,7 @@ def load():
     for r in rows: r['_h'] = [h for h, _ in B[r['i']]['s']]
     return rows, B
 
+SUBJECT = {'nb2e3cee20aac': 'undo', 'n4c839afa2daa': 'hyoka', 'nacf2ff880b08': 'igaku', 'nb021e9770dc7': 'igaku', 'n4841ff97902c': 'igaku', 'n0002d6a2f7bc': 'igaku'}   # 題名に分野がなく、似た記事から選ぶと科目が外れる国試の記事（歩行分析、ADL評価、勉強法）
 def guess(rows, labels):
     """テーマが決まっていない記事に、題名と見出しの近い記事のテーマを付ける。"""
     V = kiji.vectors(rows); inv = collections.defaultdict(list)
@@ -111,6 +115,7 @@ def guess(rows, labels):
         if rows[i]['i'] in labels:
             for g, w in v.items(): inv[g].append((i, w))
     for i, r in enumerate(rows):
+        if r['i'] in SUBJECT: r['c'] = SUBJECT[r['i']]
         fixed = r['i'] in labels
         if fixed: r['t'] = labels[r['i']]
         if fixed and r['l'] and r.get('c') != '': continue
@@ -202,8 +207,8 @@ def main():
     fixed = dropped = 0
     if before:
         turn = int(os.environ.get('GITHUB_RUN_NUMBER') or time.time() // 3600)   # 動く間隔がばらつくので、時刻ではなく回数で順番に回す
-        s = turn * RECHECK % before
-        look = dict.fromkeys(suspect + [r['i'] for r in (rows[:before] * 2)[s:s + min(RECHECK, before)]])
+        k = -(-before // RECHECK)   # 何回で一回りするか。並びの番号を k で割った余りで組に分けるので、本数が増えても順番が飛ばない
+        look = dict.fromkeys(suspect + [r['i'] for r in rows[:before][turn % k::k]])
         for key in look:
             if time.time() > end + 60: break
             try: n = fetch(key)

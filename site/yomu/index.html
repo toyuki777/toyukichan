@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#fffdf9" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1d1715" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="img/pin.jpg"><link rel="apple-touch-icon" href="img/pin.jpg"><meta name="apple-mobile-web-app-title" content="ケアの国">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;
  --sea:light-dark(#a3d8d5,#11393d);--wave:light-dark(#c9ebe8,#1d5157);--paper:light-dark(#fffdf9,#1d1715);--ink:light-dark(#3b1d14,#f5e9df);--soft:light-dark(#735a50,#c3afa3);--line:light-dark(#e6d6cb,#453833);--edge:light-dark(#4a2318,#94786b);--on:light-dark(#4a2318,#f5e9df);--onink:light-dark(#fff6ee,#1d1715);--red:light-dark(#d92a1c,#ff7a6b);--card:light-dark(#fff,#2a211e);
@@ -86,7 +86,7 @@ main:focus,h1:focus,h2:focus{outline:0}
 .list a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .list .g{font-size:14px;color:var(--soft);line-height:1.5}
 .list .d{font-size:15px;line-height:1.7;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:var(--soft)}
-.list .i{font-size:14px;color:var(--soft);display:flex;gap:14px}
+.list .i{font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:0 14px}
 .list .i b{color:var(--ink)}
 .more{display:block;margin:26px auto;min-height:48px;padding:6px 28px;border:2px solid var(--edge);border-radius:24px;background:var(--card);font-weight:600}
 .more:hover{background:var(--line)}
@@ -131,7 +131,7 @@ aside{display:none}
 .quiz>p{font-weight:700;margin-bottom:10px}
 .quiz button{display:grid;grid-template-columns:1.6em minmax(0,1fr);width:100%;text-align:left;padding:10px 12px;min-height:44px;background:none;border:0;border-top:1px solid var(--line);border-radius:0;line-height:1.7}
 .quiz button:hover{background:var(--l)}
-.quiz button.ok{background:var(--l);font-weight:700}.quiz button.ng{text-decoration:line-through;color:var(--soft)}
+.quiz button.ok{background:var(--l);font-weight:700}.quiz button.ng{text-decoration:line-through;color:var(--soft);background:none}
 .quiz div{padding-top:12px;border-top:1px solid var(--line)}
 .quiz div b{display:block}
 .text details{margin-top:3em;border-top:3px solid var(--l2);padding-top:12px;font-size:15px;line-height:1.75}
@@ -173,8 +173,8 @@ dialog .x{flex:none;min-height:44px;padding:0 16px;border:2px solid var(--edge);
 const $=(s,e=document)=>e.querySelector(s), main=$('#main'), q=$('#q');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(u,x)=>{const m=u.match(/note\.com\/toyuki777\/n\/(n[0-9a-f]+)/);return m&&BY[m[1]]?`<a href="#a-${m[1]}">${x}</a>`:`<a href="${u}" target="_blank" rel="noopener">${x}</a>`};
-const tx=s=>esc(s).replace(/\x01([^\x02]*)\x02([^\x03]*)\x03|https?:\/\/[^\s）)」』、。<>]+/g,(w,x,u)=>u?link(u,x):link(w,w));
-const store={get(k,d){try{return JSON.parse(localStorage.getItem('care-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('care-'+k,JSON.stringify(v))}catch{}}};
+const tx=s=>esc(s).replace(/\x01([^\x02]*)\x02([^\x03]*)\x03|https?:\/\/[^\s（）)」』、。<>ぁ-ん]+/g,(w,x,u)=>u?link(u,x):link(w,w));
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem('care-'+k))??d;return Array.isArray(d)&&!Array.isArray(v)?d:v}catch{return d}},set(k,v){try{localStorage.setItem('care-'+k,JSON.stringify(v))}catch{}}};
 const LANDS={k:{n:'国試の旅',w:'国家試験を学ぶ学生へ'},r:{n:'臨床の旅',w:'在宅や訪問で働く人へ'},m:{n:'経営の旅',w:'事業所を運営する管理者へ'},c:{n:'コラムの旅',w:'3つの島をつなぐ問いから'}}, SEAS=['k','r','m','c'];
 const ICON={k:'<path class="icon-fill" d="M10 16q12-5 22 2 10-7 22-2v32q-12-4-22 2-10-6-22-2Z"/><path d="M32 18v32M16 25l9 2m-9 6 9 2M41 34l12-20 5 3-12 20-7 5Z"/><path d="m50 19 5 3"/>',r:'<path class="icon-fill" d="m7 30 19-17 19 17v24H12V30"/><path d="m5 31 21-19 20 18M19 54V39h13v15"/><circle cx="49" cy="36" r="5"/><path d="M41 55v-6a8 8 0 0 1 16 0v6M22 25h8m-4-4v8"/>',m:'<rect class="icon-fill" x="10" y="9" width="42" height="29" rx="4"/><path d="M18 29v-7m11 7V17m11 12V14M22 38l-5 7m24-7 5 7M25 52h14"/><circle cx="15" cy="49" r="5"/><circle cx="48" cy="49" r="5"/><path d="M6 60v-2a9 9 0 0 1 18 0v2m15 0v-2a9 9 0 0 1 18 0v2"/>',c:'<path class="icon-fill" d="M8 43h48l-8 13H16Z"/><path class="icon-fill" d="M31 9v29H13Q27 26 31 9Z"/><path d="M31 6v37m6-28q13 10 14 23H37Z"/>'};
 const SUBJ={kaibo:'解剖学',seiri:'生理学',undo:'運動学',hattatsugaku:'人間発達学',shinri:'臨床心理学',igaku:'医学の基本',hoken:'公衆衛生・保健医療福祉',chusu:'中枢神経',koji:'高次脳機能',massho:'末梢神経・筋',kossetsu:'骨関節',naibu:'内部障害',seishin:'精神障害',shoni:'発達・小児',ronen:'老年期',kiso:'基礎作業療法学・研究法',hyoka:'作業療法評価学',chiryo:'作業療法治療学',gishi:'義肢装具',chiiki:'地域作業療法学',kanri:'管理学・臨床実習'};
@@ -186,7 +186,7 @@ const MAP={k:[['基礎を学ぶ','kaibo seiri undo hattatsugaku shinri igaku hok
 for(const l in MAP)MAP[l].push(['まとめて読む','all']);
 const land=a=>a.l||(a.i[0]==='d'?'m':a.i[0]), num=a=>+a.i.slice(1), newer=(a,b)=>a.d?(a.d<b.d?1:a.d>b.d?-1:0):num(b)-num(a), day=a=>a.d?a.d.slice(0,10).split('-').map(Number).join('.'):'', place=id=>id==='all'?'すべての記事':SUBJ[id]||THEME[id];
 const inPlace=(a,id)=>id==='all'||a.c===id||a.t.includes(id);
-let ALL=[],BY={},HEADS=null,headsJob=null,marks=store.get('marks',[]),read=store.get('read',[]),last=store.get('last',null),scrolls={},now='',stopWatch=()=>{};
+let ALL=[],BY={},HEADS=null,headsJob=null,marks=store.get('marks',[]),read=store.get('read',[]),last=store.get('last',null),stopWatch=()=>{};
 const chunks={};
 const wait={};window.careData=(n,d)=>{wait[n]?.(d);delete wait[n]};
 const load=n=>new Promise((ok,ng)=>{const s=document.createElement('script');wait[n]=ok;s.src=`data/${n}.js`;s.onload=()=>{s.remove();if(wait[n])ng(Error(n))};s.onerror=()=>{s.remove();delete wait[n];ng(Error(n))};document.head.append(s)});
@@ -201,13 +201,13 @@ function home(){
  const today=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
  const isle=l=>{const L=ALL.filter(a=>land(a)===l);return `<section class="isle ${l}"><header><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[l]}</svg><div><h2>${LANDS[l].n}</h2><p>${LANDS[l].w} <b>${L.length}本</b></p></div></header>${MAP[l].map(([h,ids])=>`<h3>${h}</h3><ul class="spots">${ids.split(' ').map(id=>[id,L.filter(a=>inPlace(a,id)).length]).filter(x=>x[1]).map(([id,n])=>`<li><a href="#${l}-${id}" style="--d:${Math.min(22,Math.round(6+Math.sqrt(n)*1.5))}px"><i></i>${place(id)}<small>${n}</small></a></li>`).join('')}</ul>`).join('')}</section>`};
  const pick=['k','r','m'].map((l,x)=>{const L=ALL.filter(a=>land(a)===l&&!a.p);return L[(today*97+x*31)%L.length]}).filter(Boolean),pub=!!ALL[0]?.d;
- show(`<section class="sea"><svg class="waves" aria-hidden="true"><defs><pattern id="w" width="190" height="120" patternUnits="userSpaceOnUse"><path d="M14 30q11-12 22 0t22 0M112 88q11-12 22 0t22 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg><div><div class="intro"><div class="mark"><img src="img/pin.jpg" alt="とゆきちゃん"></div><div><h1><span>ケアの国を</span><span>旅する</span></h1><p>とゆきちゃんの記事${ALL.length.toLocaleString()}本を、${ALL.some(a=>a.l==='c')?'4つ':'3つ'}の島から探せます。</p></div></div><div class="isles">${SEAS.filter(l=>ALL.some(a=>land(a)===l)).map(isle).join('')}</div></div></section>
+ show(`<section class="sea"><svg class="waves" aria-hidden="true"><defs><pattern id="w" width="190" height="120" patternUnits="userSpaceOnUse"><path d="M14 30q11-12 22 0t22 0M112 88q11-12 22 0t22 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></pattern></defs><rect width="100%" height="100%" fill="url(#w)"/></svg><div><div class="intro"><div class="mark"><img src="img/pin.jpg" alt="とゆきちゃん"></div><div><h1><span>ケアの国を</span><span>旅する</span></h1><p>とゆきちゃんの記事${ALL.length.toLocaleString()}本を、${ALL.some(a=>a.l==='c')?'4つ':'3つ'}の島から探せます。</p><p class="acts">${last&&BY[last]?`<a href="#a-${last}">つづきから読む</a>`:''}${pub?'<a href="#t-all">あたらしい順に見る</a>':''}</p></div></div><div class="isles">${SEAS.filter(l=>ALL.some(a=>land(a)===l)).map(isle).join('')}</div></div></section>
  <div class="wrap">${last&&BY[last]?`<section><h2>つづきから読む</h2><ul class="list">${row(BY[last])}</ul></section>`:''}${pub?`<section><h2>あたらしい記事</h2><ul class="list">${[...ALL].sort(newer).slice(0,6).map(row).join('')}</ul></section>`:''}<section><h2>きょうの行き先</h2><ul class="list">${pick.map(row).join('')}</ul></section>${pub?`<p class="about">noteで公開している無料記事を、読みやすく並べ直したページです。<a href="https://note.com/toyuki777" target="_blank" rel="noopener">noteのとゆきちゃんを開く</a>。無断転載はご遠慮ください。</p>`:''}</div>`);
 }
 
-function list(l,id){
+function list(l,id,b){
  const every=ALL.filter(a=>inPlace(a,id)).sort(newer), has=id==='all'?[]:SEAS.filter(x=>every.some(a=>land(a)===x));
- let f=l==='t'?'':l, old=l==='c';
+ let f=b?.f??(l==='t'?'':l), old=b?.old??l==='c';
  show(`<div class="band ${l}"><div><a class="back" href="#top">地図へもどる</a><h1>${id==='all'&&LANDS[l]?LANDS[l].n:place(id)}</h1><p id="cnt" role="status"></p><div class="chips" id="lands"></div></div></div><div class="narrow"><div class="chips"><button id="ord"></button></div><div id="box"></div></div>`,id==='all'&&LANDS[l]?LANDS[l].n:place(id));
  let pg;const draw=()=>{
   const L=every.filter(a=>!f||land(a)===f);if(old)L.reverse();
@@ -216,31 +216,31 @@ function list(l,id){
   $('#lands').innerHTML=has.length>1?[...has,''].map(x=>`<button data-l="${x}" aria-pressed="${x===f}">${x?LANDS[x].n:'すべての島'} ${every.filter(a=>!x||land(a)===x).length}</button>`).join(''):'';
   $('#ord').textContent=old?'新しい順にする':'古い順にする';$('#box').innerHTML='';pg=pager($('#box'),L)};
  $('#lands').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.l;draw();$(`#lands [data-l="${f}"]`)?.focus()}};
- $('#ord').onclick=()=>{old=!old;draw()};draw();return pg;
+ $('#ord').onclick=()=>{old=!old;draw()};draw();if(b)pg.upto(b.n);state=()=>({f,old});
 }
 
 function shiori(){
- const M=marks.map(i=>BY[i]).filter(Boolean),R=read.map(i=>BY[i]).filter(Boolean);
- show(`<div class="band"><div><a class="back" href="#top">地図へもどる</a><h1>しおり</h1><p>この端末のブラウザの中だけに残ります。</p></div></div><div class="narrow"><h2 style="margin-top:24px">しおりをはさんだ記事</h2>${M.length?'<div id="mk"></div>':'<p class="say">まだありません。記事の「しおりをはさむ」を押すと、ここに並びます。</p>'}${R.length?'<h2 style="margin-top:40px">読んだ記事</h2><div id="rd"></div>':''}</div>`,'しおり');
+ marks=store.get('marks',marks);read=store.get('read',read);const M=marks.map(i=>BY[i]).filter(Boolean),R=read.map(i=>BY[i]).filter(Boolean);
+ show(`<div class="band"><div><a class="back" href="#top">地図へもどる</a><h1>しおり</h1><p>この端末のブラウザの中だけに残ります。iPhoneのSafariでは、7日ほど開かないと消えることがあります。</p></div></div><div class="narrow"><h2 style="margin-top:24px">しおりをはさんだ記事</h2>${M.length?'<div id="mk"></div>':'<p class="say">まだありません。記事の「しおりをはさむ」を押すと、ここに並びます。</p>'}${R.length?'<h2 style="margin-top:40px">読んだ記事</h2><div id="rd"></div>':''}</div>`,'しおり');
  const pm=M.length&&pager($('#mk'),M),pr=R.length&&pager($('#rd'),R);return{upto(n){pm&&pm.upto(n);pr&&pr.upto(n)}};
 }
 
-const SAME={'お風呂':'入浴','風呂':'入浴','シャワー':'入浴','トイレ':'排泄','おむつ':'排泄','ごはん':'食事','ご飯':'食事','着替え':'更衣','転ぶ':'転倒','物忘れ':'認知症','もの忘れ':'認知症','脳梗塞':'脳卒中','脳出血':'脳卒中','薬':'服薬','買物':'買い物','給料':'賃金','求人':'採用','辞める':'退職','うつ':'抑うつ','子供':'子ども','リハビリ':'作業療法','骨折':'骨関節','コロナ':'感染','地震':'災害'};
-const norm=s=>s.normalize('NFKC').toLowerCase();
+const SAME={'お風呂':'入浴','風呂':'入浴','シャワー':'入浴','トイレ':'排泄','おむつ':'排泄','ごはん':'食事','ご飯':'食事','着替え':'更衣','転ぶ':'転倒','物忘れ':'認知症','もの忘れ':'認知症','脳梗塞':'脳卒中','脳出血':'脳卒中','薬':'服薬','買物':'買い物','給料':'賃金','求人':'採用','辞める':'退職','うつ':'抑うつ','子供':'子ども','リハビリ':'作業療法','骨折':'骨関節','コロナ':'感染','地震':'災害','車いす':'車椅子','車椅子':'車いす','床ずれ':'褥瘡','褥瘡':'床ずれ','片まひ':'片麻痺','排せつ':'排泄','オムツ':'排泄','実地指導':'運営指導','カスハラ':'カスタマーハラスメント','デイサービス':'通所介護','失語症':'失語','自閉症':'自閉スペクトラム','長谷川式':'hds-r','鬱':'うつ','くすり':'服薬','えん下':'嚥下','飲み込み':'嚥下','誤えん':'誤嚥','訪看':'訪問看護','終末期':'看取り'};
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/どうつ(?=[なけ])/g,'どう\0つ');
 async function find(back){
  const w=norm(q.value).split(/\s+/).filter(Boolean);
  if(!$('#hits'))show(`<div class="band"><div><a class="back" href="#top">地図へもどる</a><h1>記事をさがす</h1><p id="cnt" role="status"></p><div class="chips" id="lands"></div></div></div><div class="narrow"><div id="hits"></div></div>`,'記事をさがす');
  const box=$('#hits');
  if(!w.length){box.innerHTML='<p class="say">上の欄に、病名、場面、制度の名前などを入れてください。間を空けると、両方をふくむ記事にしぼれます。</p>';$('#cnt').textContent='';$('#lands').innerHTML='';return}
  if(!HEADS){const asked=q.value;headsJob??=load('search').then(d=>{HEADS={};for(const[i,h]of d)HEADS[i]=norm(h)}).catch(()=>{headsJob=null});await headsJob;if(asked!==q.value)return}
- if(!$('#hits'))return;
- const R=[];for(const a of ALL){a.z??=norm(a.s+' '+a.r+' '+a.g+' '+a.t.map(x=>THEME[x]).join(' ')+' '+(SUBJ[a.c]||''));a.y??=norm(a.s+' '+a.g);const h=HEADS?.[a.i]||'';let sc=0;if(w.every(x=>{const u=SAME[x],p=a.y.includes(x)?6:a.z.includes(x)?3:h.includes(x)?2:u&&(a.z.includes(u)||h.includes(u))?1:0;sc+=p;return p}))R.push([sc,a])}
+ if(!$('#hits'))return;const kata=x=>/^[ぁ-ゖー]{3,}$/.test(x)?x.replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)):0;
+ const R=[];for(const a of ALL){a.z??=norm(a.s+' '+a.r+' '+a.g+' '+a.t.map(x=>THEME[x]).join(' ')+' '+(SUBJ[a.c]||''));a.y??=norm(a.s+' '+a.g);const h=HEADS?.[a.i]||'';let sc=0;if(w.every(x=>{const u=SAME[x]||kata(x),p=a.y.includes(x)?6:a.z.includes(x)?3:h.includes(x)?2:u?(a.y.includes(u)?1.5:a.z.includes(u)||h.includes(u)?1:0):0;sc+=p;return p}))R.push([sc,a])}
  R.sort((a,b)=>b[0]-a[0]||newer(a[1],b[1]));
- let f='',hits;const draw=()=>{const L=R.map(x=>x[1]).filter(a=>!f||land(a)===f);$('#cnt').textContent=`「${q.value.trim()}」に合う記事 ${R.length}本（題名と見出しから探しています）`;
+ let f=back?.f??'',hits;const draw=()=>{const L=R.map(x=>x[1]).filter(a=>!f||land(a)===f);$('#cnt').textContent=`「${q.value.trim()}」に合う記事 ${R.length}本（${HEADS?'題名と見出し':'通信が届かず、題名だけ'}から探しています）`;
   const has=SEAS.filter(x=>R.some(r=>land(r[1])===x));$('#lands').innerHTML=has.length>1?['',...has].map(x=>`<button data-l="${x}" aria-pressed="${x===f}">${x?LANDS[x].n:'すべての島'} ${R.filter(r=>!x||land(r[1])===x).length}</button>`).join(''):'';
   box.innerHTML='';if(L.length)hits=pager(box,L);else box.innerHTML='<p class="say">見つかりませんでした。言葉を短くするか、言いかえてみてください（例：「お風呂」を「入浴」に）。</p>'};
  $('#lands').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.l;draw();$(`#lands [data-l="${f}"]`)?.focus()}};draw();
- if(back){hits?.upto(back.n);scrollTo(0,back.y)}
+ if(back){hits?.upto(back.n);scrollTo(0,back.y)}else if(scrollY>$('.narrow').offsetTop)scrollTo(0,0);state=()=>({f,q:q.value})
 }
 
 const cutHead=h=>{const m=h.split(/\s*(?:――|——|―|—)\s*/);return[m[0],m.slice(1).join('、')]};
@@ -248,23 +248,25 @@ const block=(b,n)=>{const[t,v]=b;
  if(t==='p')return`<p>${tx(v)}</p>`;if(t==='h')return`<h3>${tx(v)}</h3>`;if(t==='q')return`<blockquote>${tx(v)}</blockquote>`;
  if(t==='i')return`<figure><img src="${esc(v)}?width=800" alt="${esc(b[2])}"${b[3]&&b[4]?` width="${b[3]}" height="${b[4]}"`:''} loading="lazy">${b[5]?`<figcaption>${esc(b[5])}</figcaption>`:''}</figure>`;
  if(t==='u'||t==='o')return`<${t}l>${v.map(x=>`<li>${tx(x)}</li>`).join('')}</${t}l>`;
- if(t==='z')return`<div class="quiz" data-a="${b[3]}"><p>${esc(v)}</p>${b[2].map((x,k)=>`<button data-n="${k+1}"><span>${k+1}</span><span>${esc(x)}</span></button>`).join('')}<div hidden role="status"><b></b>${b[4].map(x=>`<p>${tx(x)}</p>`).join('')}</div></div>`;
+ if(t==='z')return`<div class="quiz" data-a="${b[3]}"><p>${tx(v)}</p>${b[2].map((x,k)=>`<button data-n="${k+1}"><span>${k+1}</span><span>${esc(x.replace(/\x01([^\x02]*)\x02[^\x03]*\x03/g,'$1'))}</span></button>`).join('')}<div hidden role="status"><b></b>${b[4].map(x=>`<p>${tx(x)}</p>`).join('')}</div></div>`;
  return''};
 const label=h=>{const[x,y]=cutHead(h);return(y&&/（\d+）$/.test(x)?y:x)||y||'つづき'};
 const trail=S=>`<div class="trail"><img class="walk" src="img/pin.jpg" alt=""><ol>${S.map((s,k)=>`<li><a href="#" data-s="${k}">${esc(label(s[0]))}</a></li>`).join('')}</ol></div>`;
 
-async function article(id){
- const a=BY[id];if(!a)return home();const l=land(a),h0=location.hash;
+async function article(id,b){
+ const a=BY[id];if(!a)return show(`<div class="band"><div><a class="back" href="#top">地図へもどる</a><h1>この記事は、いま載せていません</h1><p>公開をやめたか、有料になった記事かもしれません。</p><p class="acts"><a href="https://note.com/toyuki777/n/${id}" target="_blank" rel="noopener">noteで確かめる</a></p></div></div>`,'載せていない記事');const l=land(a),h0=location.hash;
  const at=l==='c'?'all':a.c||a.t.find(x=>MAP[l].some(g=>g[1].split(' ').includes(x)))||a.t[0];
- const head=`<div class="head ${l}"><div><a class="back" href="#${at?l+'-'+at:'top'}">${at?(at==='all'?LANDS[l].n:place(at))+'の一覧へ':'地図へもどる'}</a><p class="g">${esc(a.g||a.t.map(x=>THEME[x]).join('、'))}</p><h1>${esc(a.s)}</h1><div class="acts"><span>${a.v?a.v+'、':''}約${a.m}分${a.p?'、有料の記事':''}${a.d?`、${day(a)}公開`:''}</span><button data-act="mark"></button>${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">noteで開く</a>`:''}<button data-act="size">文字の大きさ</button></div>${a.r?`<p class="d">${esc(a.r)}</p>`:''}</div></div>`;
+ const fr=history.state?.from||'',fm=fr.match(/^([krmct])-(\w+)$/),fn=fr==='find'?'検索の結果':fr==='shiori'?'しおり':fm&&place(fm[2])?(fm[2]==='all'&&LANDS[fm[1]]?LANDS[fm[1]].n:place(fm[2]))+'の一覧':'';
+ const head=`<div class="head ${l}"><div>${fn?`<a class="back" href="#${fr}" data-back>${fn}へもどる</a>`:`<a class="back" href="#${at?l+'-'+at:'top'}">${at?(at==='all'?LANDS[l].n:place(at))+'の一覧へ':'地図へもどる'}</a>`}<p class="g">${esc(a.g||a.t.map(x=>THEME[x]).join('、'))}</p><h1>${esc(a.s)}</h1><div class="acts"><span>${a.v?a.v+'、':''}約${a.m}分${a.p?'、有料の記事':''}${a.d?`、${day(a)}公開`:''}</span><button data-act="mark"></button>${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">noteで開く</a>`:''}<button data-act="size">文字の大きさ</button></div>${a.r?`<p class="d">${esc(a.r)}</p>`:''}</div></div>`;
  show(head+`<div class="art ${l}"><p class="say" role="status">本文を読み込んでいます。</p></div>`,a.s);paintMark(id);
- let d;try{chunks[a.b]??=load('b/'+String(a.b).padStart(3,'0'));d=(await chunks[a.b])[id];if(!d)throw Error(id)}catch{delete chunks[a.b];if(location.hash===h0){$('.art').innerHTML='<div class="say"><p>本文を読み込めませんでした。通信を確かめて、もう一度押してください。</p><button class="more" id="retry" style="margin-left:0">もう一度読み込む</button></div>';$('#retry').onclick=()=>article(id)}return}
+ let d;try{chunks[a.b]??=load('b/'+String(a.b).padStart(3,'0'));d=(await chunks[a.b])[id];if(!d)throw Error(id)}catch{delete chunks[a.b];if(location.hash===h0){$('.art').innerHTML='<div class="say"><p>本文を読み込めませんでした。通信を確かめて、もう一度押してください。</p><button class="more" id="retry" style="margin-left:0">もう一度読み込む</button></div>';$('#retry').onclick=()=>article(id,b)}return}
  if(location.hash!==h0)return;
- last=id;store.set('last',id);
+ const prev=store.get('at',null);last=id;store.set('last',id);
  const S=d.s, near=a.n.map(i=>BY[i]).filter(Boolean),same=near.filter(x=>land(x)===l),oth=near.filter(x=>land(x)!==l);
  $('.art').innerHTML=`<aside aria-label="目次">${trail(S)}</aside><div class="text"><div>${d.l.map(block).join('')}</div>${a.p?`<p><b>この先は有料です。</b>${a.u?'つづきは、noteで読めます。':''}見出しだけを、目次に載せています。</p>`:S.map((s,k)=>{const[x,y]=cutHead(s[0]);return`<section><h2 data-k="${k}" tabindex="-1">${esc(x)}${y?`<span>${esc(y)}</span>`:''}</h2>${s[1].map(block).join('')}</section>`}).join('')}${d.f.length||d.e.length?`<details><summary>参考資料と、確かめた範囲（${d.f.length}件）</summary><ul>${d.f.map(r=>`<li>${tx(r[0])}${r[1].map(u=>link(esc(u),esc(u))).join('')}${r[2]?`<small>${tx(r[2])}</small>`:''}</li>`).join('')}</ul>${d.e.map(x=>`<p><small>${tx(x)}</small></p>`).join('')}</details>`:''}<p class="rights">無断転載はご遠慮ください。引用や紹介をするときは、出典として「とゆきちゃん」の名前と${a.u?`<a href="${esc(a.u)}" target="_blank" rel="noopener">noteの記事のURL</a>`:'記事の題名'}を書いてください。</p></div>`;
  $('.art').insertAdjacentHTML('afterend',`<nav class="near" aria-label="つぎに読む記事">${same.length?`<h2>近くの記事</h2><ul class="list">${same.map(row).join('')}</ul>`:''}${oth.length?`<h2>ほかの島の、つながる記事</h2><ul class="list">${oth.map(row).join('')}</ul>`:''}</nav>`);
  document.body.insertAdjacentHTML('beforeend',`<div class="foot ${l}"><div class="road"><img class="walk" src="img/pin.jpg" alt=""></div><button data-act="toc">目次</button><button data-act="mark"></button><button data-act="size">文字</button></div>`);paintMark(id);
+ if(b)scrollTo(0,b.y);else if(prev?.i===id&&prev.k>0&&S[prev.k])$('.acts').insertAdjacentHTML('afterend',`<p class="acts"><button data-s="${prev.k}">前回の続き「${esc(label(S[prev.k][0]))}」へ</button></p>`);
  if(!a.p)watch(id,S);
 }
 function watch(id,S){
@@ -272,19 +274,20 @@ function watch(id,S){
  const run=()=>{tick=0;let k=-1;for(let i=0;i<H.length;i++){if(H[i].getBoundingClientRect().top<150)k=i;else break}
   const r=art.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));
   road.firstElementChild.style.transform=`translateX(${p*road.clientWidth}px)`;
-  if(k!==cur){cur=k;const li=[...side.querySelectorAll('li')];li.forEach((e,i)=>{e.classList.toggle('past',i<k);e.classList.toggle('now',i===k);if(i===k)e.firstElementChild.setAttribute('aria-current','true');else e.firstElementChild.removeAttribute('aria-current')});
+  if(k!==cur){cur=k;if(k>=0)store.set('at',{i:id,k});const li=[...side.querySelectorAll('li')];li.forEach((e,i)=>{e.classList.toggle('past',i<k);e.classList.toggle('now',i===k);if(i===k)e.firstElementChild.setAttribute('aria-current','true');else e.firstElementChild.removeAttribute('aria-current')});
    const e=li[Math.max(0,k)];if(e){side.querySelector('.walk').style.transform=`translateY(${e.offsetTop+5}px)`;if(side.scrollHeight>side.clientHeight)side.scrollTop=e.offsetTop-side.clientHeight/2}}
-  if(!done&&p>.97){done=true;read=[id,...read.filter(x=>x!==id)];store.set('read',read)}};
+  if(!done&&p>.97){done=true;read=store.get('read',read);read=[id,...read.filter(x=>x!==id)];store.set('read',read)}};
  const on=()=>{tick||=requestAnimationFrame(run)};addEventListener('scroll',on,{passive:true});addEventListener('resize',on);stopWatch=()=>{removeEventListener('scroll',on);removeEventListener('resize',on);stopWatch=()=>{}};run();
 }
 const paintMark=id=>document.querySelectorAll('[data-act=mark]').forEach(b=>{const y=marks.includes(id);b.setAttribute('aria-pressed',y);b.textContent=b.closest('.foot')?'しおり':y?'しおりをはさみました':'しおりをはさむ'});
 const SZ=[17,19,21,15];let sz=store.get('size',0);const setSize=()=>document.documentElement.style.setProperty('--fs',SZ[sz]+'px');setSize();
 const go=k=>{const h=$(`.text h2[data-k="${k}"]`);if(h){h.scrollIntoView();h.focus({preventScroll:true})}};
 document.addEventListener('click',e=>{
+ if(e.target.closest('[data-back]')){e.preventDefault();history.back();return}
  const s=e.target.closest('[data-s]');if(s){e.preventDefault();$('dialog')?.close();go(s.dataset.s);return}
  const o=e.target.closest('.quiz button');if(o){const z=o.closest('.quiz'),A=z.dataset.a,r=z.querySelector('div');z.querySelectorAll('button').forEach(b=>{b.classList.toggle('ok',b.dataset.n===A);b.classList.toggle('ng',b===o&&b.dataset.n!==A)});r.hidden=false;r.firstElementChild.textContent=o.dataset.n===A?`正解です。答えは${A}`:`答えは${A}です`;return}
  const b=e.target.closest('[data-act]');if(!b)return;const id=location.hash.slice(3);
- if(b.dataset.act==='mark'){marks=marks.includes(id)?marks.filter(x=>x!==id):[id,...marks];store.set('marks',marks);paintMark(id)}
+ if(b.dataset.act==='mark'){{const on=marks.includes(id);marks=store.get('marks',marks).filter(x=>x!==id);if(!on)marks=[id,...marks]}store.set('marks',marks);paintMark(id)}
  if(b.dataset.act==='size'){sz=(sz+1)%SZ.length;store.set('size',sz);setSize()}
  if(b.dataset.act==='toc'){const d=document.createElement('dialog');d.className=b.closest('.foot').className.replace('foot','').trim();d.setAttribute('aria-label','目次');d.innerHTML=`<div class="dh"><h2>この記事の道のり</h2><button class="x">とじる</button></div>`+$('aside').innerHTML;document.body.append(d);d.onclose=()=>d.remove();d.onclick=x=>{if(x.target===d||x.target.closest('.x'))d.close()};d.showModal();const n=d.querySelector('.now')||d.querySelector('li');if(n){d.querySelector('.walk').style.transform=`translateY(${n.offsetTop+5}px)`;n.scrollIntoView({block:'center'})}}
 });
@@ -293,11 +296,18 @@ document.addEventListener('copy',e=>{
  const a=BY[location.hash.slice(3)],s=getSelection(),x=s.toString().trim(),n=s.rangeCount&&s.getRangeAt(0),art=$('.art .text');
  if(!a||!n||!art||!n.intersectsNode(art)||x.length<20||e.target.closest?.('input'))return;
  e.clipboardData.setData('text/plain',`${x}\n\n出典：とゆきちゃん「${a.s.replace(/「/g,'『').replace(/」/g,'』')}」${a.u?'\n'+a.u:''}`);e.preventDefault()});
+// 戻ったときの位置と絞りこみは、履歴の1つごとに覚える（同じ一覧でも、開き直したときは先頭から）
+history.scrollRestoration='manual';
+let here='';const spots=(()=>{try{return JSON.parse(sessionStorage.getItem('care-spots'))||{}}catch{return{}}})();let key='',state=()=>({}),kept=false;
+const keep=()=>{if(!key)return;spots[key]={y:scrollY,n:document.querySelectorAll('.narrow .list li').length,...state()};try{sessionStorage.setItem('care-spots',JSON.stringify(spots))}catch{}};
+addEventListener('pagehide',keep);document.addEventListener('visibilitychange',()=>{if(document.hidden)keep()});
+document.addEventListener('click',e=>{if(e.target.closest?.('a[href^="#"]:not([data-s])')){keep();kept=true;setTimeout(()=>kept=false,300)}},true);
 function route(){
- if(now)scrolls[now]={y:scrollY,n:document.querySelectorAll('.narrow .list li').length};
- const h=location.hash.slice(1),m=h.match(/^([akrmct])-([a-z0-9]+)$/);now=h||'top';$('dialog')?.close();
- let pg;if(m&&m[1]==='a')article(m[2]);else if(m&&place(m[2]))pg=list(m[1],m[2]);else if(h==='shiori')pg=shiori();else if(h==='find')find(scrolls.find);else home();
- const b=scrolls[now];if(b&&!(m&&m[1]==='a')){pg?.upto(b.n);scrollTo(0,b.y)}else scrollTo(0,0);
+ if(!kept)keep();kept=false;state=()=>({});
+ const b=history.state?.k&&spots[history.state.k];const h=location.hash.slice(1);if(!history.state?.k)history.replaceState({k:Date.now().toString(36)+Math.random().toString(36).slice(2,6),from:here},'');key=history.state.k;here=h;
+ const m=h.match(/^([akrmct])-([a-z0-9]+)$/);$('dialog')?.close();
+ let pg;if(m&&m[1]==='a')article(m[2],b);else if(m&&place(m[2]))list(m[1],m[2],b);else if(h==='shiori')pg=shiori();else if(h==='find'){if(b?.q)q.value=b.q;find(b)}else home();
+ if(b&&!(m&&m[1]==='a')){pg?.upto(b.n);scrollTo(0,b.y)}else scrollTo(0,0);
  if(h!=='find'){const e=$('h1',main)||main;e.tabIndex=-1;e.focus({preventScroll:true})}
 }
 let t=0;q.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{if(location.hash==='#find')find();else if(q.value.trim())location.hash='find'},180)});

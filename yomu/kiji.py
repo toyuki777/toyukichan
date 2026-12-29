@@ -3,7 +3,7 @@ import collections, html, math, re, unicodedata
 from html.parser import HTMLParser
 
 NUM = re.compile(r'^(\d{1,2})(?:．|\.(?!\d))\s*(.*)$')
-URL = re.compile(r'https?://[^\s）)」』、。<>]+')
+URL = re.compile(r'https?://(?:\([^\s()（）]*\)|[^\s（）()」』、。<>])+')
 REFHEAD = re.compile(r'^(参考資料|参考文献)(と確認範囲)?\d?$')
 
 SUBJ = [  # 国試の科目：（番号, 名前, 手がかり）。上から順に、最初に合ったもの
@@ -82,10 +82,29 @@ def blocks(L, loose=False):
             gap=False; i+=1; continue
         nx=L[i+1] if i+1<n else ''
         short=lambda x: len(x)<=36 and not re.search(r'[。、」』？?！!…：:]$',x)
-        if (len(s)<=36 or (gap and len(s)<=52)) and nx and not (loose and looks_plain(s,nx,out)) and not re.search(r'[。、」』？?！!…]$',s) and not URL.search(s) and not s.startswith('※') and not re.search(r'\d.*[=＝≒]|[=＝≒].*\d',s):
+        # 前の段落が「、」で終わっていたら、文の途中なので、小見出しにしない
+        if (len(s)<=36 or (gap and len(s)<=52)) and nx and not (out and out[-1][0]=='p' and out[-1][1].endswith('、')) and not (loose and looks_plain(s,nx,out)) and not re.search(r'[。、」』？?！!…]$',s) and not URL.search(s) and not s.startswith('※') and not re.search(r'\d.*[=＝≒]|[=＝≒].*\d',s):
             out.append(['h',s.rstrip('：:')]); gap=False; i+=1; continue
         if re.match(r'^「.*」$',s) or re.match(r'^『.*』$',s): out.append(['q',s]); gap=False; i+=1; continue
         out.append(['p',s]); gap=False; i+=1
+    return out
+
+OPT = re.compile(r'^[（(]?([1-5１-５])[）)．.　\s]\s*(.+)$')   # 選択肢「1）…」「(1) …」「1　…」
+ANS = re.compile(r'^(?:正答|正解|答え)\s*(?:[:：]|は)?\s*[（(]?([1-5１-５])[）)]?(?:です|(?=[。．\s　])|$)[。．\s　]*(.*)$', re.S)   # 「正答：3」「正解は(2)です。…」。答えが2つ以上の行と、番号のすぐ後に字が続く行（「答えは3つあります」）は当てない
+def quizzes(B):
+    """「1）…」の箇条書きのすぐあとに正答がある問題を、押して答えを見る形（z）にする。note の公開記事（update.py）だけが使う。"""
+    out=[]; i=0
+    while i<len(B):
+        b=B[i]; m=[OPT.match(x) for x in b[1]] if b[0] in 'uo' and 3<=len(b[1])<=5 else []
+        a=ANS.match(B[i+1][1]) if m and all(m) and i+1<len(B) and B[i+1][0] in 'ph' else None
+        if a and out and out[-1][0] in 'ph' and [int(unicodedata.normalize('NFKC',x[1])) for x in m]==list(range(1,len(m)+1)) and int(unicodedata.normalize('NFKC',a[1]))<=len(m):   # 答えの番号が選択肢の数を超える問題は、変えない
+            q=re.sub(r'^問(?:題|\s?\d+)[　\s．.：:]*','',out.pop()[1]); ex=[a[2]] if a[2] else []; i+=2
+            if not ex and i<len(B) and B[i]==['h','解説']: i+=1
+            if not ex and i<len(B) and B[i][0]=='p': ex.append(re.sub(r'^解説\s*[:：　]?\s*','',B[i][1])); i+=1
+            # 選択肢ごとの説明（「1は誤りです…」「選択肢2の…」）が続くときは、押す前に見えないように、解説に入れる
+            while ex and i<len(B) and B[i][0]=='p' and re.search(r'^(?:選択肢)?[1-5１-５](?:は|の|も|と|や|で|、)|[1-5１-５](?:は|も)(?:誤り|不適切)',B[i][1]): ex.append(B[i][1]); i+=1
+            out.append(['z',q,[x[2] for x in m],int(unicodedata.normalize('NFKC',a[1])),ex]); continue
+        out.append(b); i+=1
     return out
 
 def refs(L):
